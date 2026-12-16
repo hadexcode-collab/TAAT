@@ -1,0 +1,193 @@
+{
+  "ground_truth_two_wheelers": 55,
+  "overall": {
+    "rtdetr_r18@640": {
+      "tp": 14,
+      "fp": 0,
+      "recall": 0.255,
+      "precision": 1.0
+    },
+    "rtdetr_r18@adaptive": {
+      "tp": 41,
+      "fp": 2,
+      "recall": 0.745,
+      "precision": 0.953
+    },
+    "rtdetr_r18@full": {
+      "tp": 14,
+      "fp": 0,
+      "recall": 0.255,
+      "precision": 1.0
+    },
+    "rtdetr_r18@tiles3x3": {
+      "tp": 41,
+      "fp": 5,
+      "recall": 0.745,
+      "precision": 0.891
+    },
+    "yolo11n@1280": {
+      "tp": 8,
+      "fp": 0,
+      "recall": 0.145,
+      "precision": 1.0
+    },
+    "yolo11n@640": {
+      "tp": 6,
+      "fp": 0,
+      "recall": 0.109,
+      "precision": 1.0
+    },
+    "yolo11n@tiles3x3": {
+      "tp": 18,
+      "fp": 0,
+      "recall": 0.327,
+      "precision": 1.0
+    },
+    "yolo11s@1280": {
+      "tp": 12,
+      "fp": 0,
+      "recall": 0.218,
+      "precision": 1.0
+    },
+    "yolo11s@640": {
+      "tp": 8,
+      "fp": 0,
+      "recall": 0.145,
+      "precision": 1.0
+    },
+    "yolo11s@tiles3x3": {
+      "tp": 24,
+      "fp": 0,
+      "recall": 0.436,
+      "precision": 1.0
+    }
+  },
+  "per_video": {
+    "AMAT_input10": {
+      "gt": 12,
+      "rtdetr_r18@640": {
+        "tp": 11,
+        "fp": 0,
+        "recall": 0.917,
+        "precision": 1.0
+      },
+      "rtdetr_r18@adaptive": {
+        "tp": 11,
+        "fp": 1,
+        "recall": 0.917,
+        "precision": 0.917
+      },
+      "rtdetr_r18@full": {
+        "tp": 11,
+        "fp": 0,
+        "recall": 0.917,
+        "precision": 1.0
+      },
+      "rtdetr_r18@tiles3x3": {
+        "tp": 11,
+        "fp": 3,
+        "recall": 0.917,
+        "precision": 0.786
+      },
+      "yolo11n@1280": {
+        "tp": 8,
+        "fp": 0,
+        "recall": 0.667,
+        "precision": 1.0
+      },
+      "yolo11n@640": {
+        "tp": 6,
+        "fp": 0,
+        "recall": 0.5,
+        "precision": 1.0
+      },
+      "yolo11n@tiles3x3": {
+        "tp": 9,
+        "fp": 0,
+        "recall": 0.75,
+        "precision": 1.0
+      },
+      "yolo11s@1280": {
+        "tp": 8,
+        "fp": 0,
+        "recall": 0.667,
+        "precision": 1.0
+      },
+      "yolo11s@640": {
+        "tp": 8,
+        "fp": 0,
+        "recall": 0.667,
+        "precision": 1.0
+      },
+      "yolo11s@tiles3x3": {
+        "tp": 11,
+        "fp": 0,
+        "recall": 0.917,
+        "precision": 1.0
+      }
+    },
+    "TAAT_intersection_10fps": {
+      "gt": 43,
+      "rtdetr_r18@640": {
+        "tp": 3,
+        "fp": 0,
+        "recall": 0.07,
+        "precision": 1.0
+      },
+      "rtdetr_r18@adaptive": {
+        "tp": 30,
+        "fp": 1,
+        "recall": 0.698,
+        "precision": 0.968
+      },
+      "rtdetr_r18@full": {
+        "tp": 3,
+        "fp": 0,
+        "recall": 0.07,
+        "precision": 1.0
+      },
+      "rtdetr_r18@tiles3x3": {
+        "tp": 30,
+        "fp": 2,
+        "recall": 0.698,
+        "precision": 0.938
+      },
+      "yolo11n@1280": {
+        "tp": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "precision": 0.0
+      },
+      "yolo11n@640": {
+        "tp": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "precision": 0.0
+      },
+      "yolo11n@tiles3x3": {
+        "tp": 9,
+        "fp": 0,
+        "recall": 0.209,
+        "precision": 1.0
+      },
+      "yolo11s@1280": {
+        "tp": 4,
+        "fp": 0,
+        "recall": 0.093,
+        "precision": 1.0
+      },
+      "yolo11s@640": {
+        "tp": 0,
+        "fp": 0,
+        "recall": 0.0,
+        "precision": 0.0
+      },
+      "yolo11s@tiles3x3": {
+        "tp": 13,
+        "fp": 0,
+        "recall": 0.302,
+        "precision": 1.0
+      }
+    }
+  }
+}

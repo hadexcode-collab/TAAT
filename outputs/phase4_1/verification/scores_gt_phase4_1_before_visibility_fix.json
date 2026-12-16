@@ -1,0 +1,456 @@
+{
+  "taat_4_1": {
+    "samples": 12,
+    "in_view_thumbs": 100,
+    "covered_thumbs": 84,
+    "fragments": 1,
+    "id_switches": 1,
+    "duplicate_boxes": 1,
+    "per_sample": {
+      "amat_60_0": {
+        "seq": [
+          31,
+          31,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "2/2",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_60_1": {
+        "seq": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 1
+      },
+      "amat_140_2": {
+        "seq": [
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39,
+          39
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_140_3": {
+        "seq": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          -1
+        ],
+        "coverage": "9/9",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_220_4": {
+        "seq": [
+          86,
+          86,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "2/2",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_220_5": {
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          81,
+          81,
+          81,
+          81,
+          81,
+          81
+        ],
+        "coverage": "6/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_30_6": {
+        "seq": [
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_30_7": {
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coverage": "0/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_100_8": {
+        "seq": [
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          190,
+          0
+        ],
+        "coverage": "9/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_100_9": {
+        "seq": [
+          213,
+          213,
+          213,
+          213,
+          213,
+          213,
+          213,
+          213,
+          213,
+          249
+        ],
+        "coverage": "10/10",
+        "fragments": 1,
+        "id_switches": 1,
+        "duplicate_boxes": 0
+      },
+      "taat_170_10": {
+        "seq": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_170_11": {
+        "seq": [
+          241,
+          241,
+          0,
+          241,
+          241,
+          241,
+          241,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "6/7",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      }
+    },
+    "coverage": 0.84
+  },
+  "no_topology_4_1": {
+    "samples": 12,
+    "in_view_thumbs": 100,
+    "covered_thumbs": 83,
+    "fragments": 1,
+    "id_switches": 1,
+    "duplicate_boxes": 0,
+    "per_sample": {
+      "amat_60_0": {
+        "seq": [
+          31,
+          31,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "2/2",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_60_1": {
+        "seq": [
+          9,
+          9,
+          9,
+          0,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9
+        ],
+        "coverage": "9/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_140_2": {
+        "seq": [
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44,
+          44
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_140_3": {
+        "seq": [
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          9,
+          -1
+        ],
+        "coverage": "9/9",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_220_4": {
+        "seq": [
+          95,
+          95,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "2/2",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_220_5": {
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          90,
+          90,
+          90,
+          90,
+          90,
+          90
+        ],
+        "coverage": "6/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_30_6": {
+        "seq": [
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82,
+          82
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_30_7": {
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coverage": "0/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_100_8": {
+        "seq": [
+          191,
+          191,
+          191,
+          191,
+          191,
+          191,
+          191,
+          191,
+          191,
+          0
+        ],
+        "coverage": "9/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_100_9": {
+        "seq": [
+          211,
+          211,
+          211,
+          211,
+          211,
+          211,
+          211,
+          211,
+          211,
+          246
+        ],
+        "coverage": "10/10",
+        "fragments": 1,
+        "id_switches": 1,
+        "duplicate_boxes": 0
+      },
+      "taat_170_10": {
+        "seq": [
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120,
+          120
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_170_11": {
+        "seq": [
+          238,
+          238,
+          0,
+          238,
+          238,
+          238,
+          238,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "6/7",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      }
+    },
+    "coverage": 0.83
+  }
+}

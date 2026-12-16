@@ -1,0 +1,11 @@
+{
+  "note": "Evaluation-only crops for manual verification (not used by the pipeline). Chosen to cover far-field small two-wheelers and dense mid-field traffic.",
+  "crops": [
+    {"id": "amat_075", "video": "AMAT_input10", "frame": 75, "box": [540, 290, 960, 470]},
+    {"id": "amat_150", "video": "AMAT_input10", "frame": 150, "box": [540, 290, 960, 470]},
+    {"id": "int_000_center", "video": "TAAT_intersection_10fps", "frame": 0, "box": [580, 340, 900, 560]},
+    {"id": "int_000_topleft", "video": "TAAT_intersection_10fps", "frame": 0, "box": [200, 100, 560, 320]},
+    {"id": "int_110_center", "video": "TAAT_intersection_10fps", "frame": 110, "box": [580, 340, 900, 560]},
+    {"id": "int_110_topleft", "video": "TAAT_intersection_10fps", "frame": 110, "box": [200, 100, 560, 320]}
+  ]
+}

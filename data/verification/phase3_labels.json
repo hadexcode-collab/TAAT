@@ -1,0 +1,103 @@
+{
+ "note": "Manual verification by visual inspection (Claude) of 3x-8x zoomed crops, 2026-12-15. Unit: one two-wheeler (bicycle/motorcycle/scooter incl. riders). tp/fp = pooled detection cluster ids from outputs/phase3/verification/clusters.json; duplicates or partial boxes on an already-counted vehicle are fp; missed = two-wheelers whose centre lies in the crop and that no pooled cluster covers. Auto-rickshaws and pedestrians are not two-wheelers. Missed counts in dense aerial crops are uncertain by about +/-2; vehicles cut by the crop edge are ignored.",
+ "crops": {
+  "amat_075": {
+   "tp": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "fp": [
+    6
+   ],
+   "missed": 0,
+   "comment": "6 = partial box on rider 4"
+  },
+  "amat_150": {
+   "tp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "fp": [
+    7,
+    8
+   ],
+   "missed": 1,
+   "comment": "7 = dark object behind scooter 1, possibly an occluded rider or auto-rickshaw rear: conservatively fp; 8 = partial box on rider 3; missed = tiny far rider near (785,335), uncertain"
+  },
+  "int_000_center": {
+   "tp": [
+    1,
+    2,
+    3,
+    5
+   ],
+   "fp": [
+    4
+   ],
+   "missed": 2,
+   "comment": "4 = shifted duplicate of 1; 2 carries two riders (one vehicle); missed: bike near island (~885,445), bike near (850,555)"
+  },
+  "int_000_topleft": {
+   "tp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fp": [
+    9
+   ],
+   "missed": 1,
+   "comment": "9 = auto-rickshaw (adaptive)"
+  },
+  "int_110_center": {
+   "tp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15
+   ],
+   "fp": [
+    12
+   ],
+   "missed": 0,
+   "comment": "12 = pedestrian near island"
+  },
+  "int_110_topleft": {
+   "tp": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "fp": [],
+   "missed": 6,
+   "comment": "8 = rider at top-right edge (previously counted as missed)"
+  }
+ }
+}

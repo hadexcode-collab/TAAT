@@ -1,0 +1,112 @@
+{
+ "AMAT_input10": {
+  "ids_unique": true,
+  "tracks_created": 117,
+  "confirmed": 87,
+  "confirmed_never_moved_hidden": 3,
+  "visible_tracks": 31,
+  "visible_obs_jumps_gt_1h_per_frame": 16,
+  "largest_jumps": [
+   [
+    2.03,
+    32,
+    55,
+    56
+   ],
+   [
+    2.01,
+    43,
+    83,
+    84
+   ],
+   [
+    1.72,
+    32,
+    54,
+    55
+   ]
+  ],
+  "visible_tracks_displacement_lt_1h": [
+   [
+    0.93,
+    44,
+    16
+   ]
+  ]
+ },
+ "TAAT_intersection_10fps": {
+  "ids_unique": true,
+  "tracks_created": 330,
+  "confirmed": 219,
+  "confirmed_never_moved_hidden": 27,
+  "visible_tracks": 101,
+  "visible_obs_jumps_gt_1h_per_frame": 189,
+  "largest_jumps": [
+   [
+    4.87,
+    256,
+    215,
+    216
+   ],
+   [
+    4.56,
+    256,
+    211,
+    212
+   ],
+   [
+    3.63,
+    246,
+    205,
+    206
+   ]
+  ],
+  "visible_tracks_displacement_lt_1h": [
+   [
+    0.07,
+    28,
+    44
+   ],
+   [
+    0.13,
+    111,
+    61
+   ],
+   [
+    0.13,
+    190,
+    54
+   ],
+   [
+    0.15,
+    207,
+    55
+   ],
+   [
+    0.3,
+    32,
+    51
+   ],
+   [
+    0.53,
+    107,
+    126
+   ],
+   [
+    0.59,
+    74,
+    207
+   ],
+   [
+    0.67,
+    46,
+    53
+   ],
+   [
+    0.73,
+    161,
+    3
+   ]
+  ]
+ }
+}

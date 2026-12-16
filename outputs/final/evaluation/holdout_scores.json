@@ -1,0 +1,78 @@
+{
+  "aggregate": {
+    "samples": 13,
+    "in_view": 75,
+    "covered": 69,
+    "fragments": 1,
+    "id_switches": 0,
+    "duplicate_boxes": 0,
+    "coverage": 0.92
+  },
+  "per_sample": {
+    "ho_amat_20_0": {
+      "coverage": "4/4",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_amat_20_1": {
+      "coverage": "4/8",
+      "fragments": 1,
+      "switches": 0
+    },
+    "ho_amat_100_2": {
+      "coverage": "8/8",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_amat_100_3": {
+      "coverage": "5/7",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_amat_180_4": {
+      "coverage": "1/1",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_amat_260_5": {
+      "coverage": "2/2",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_amat_260_6": {
+      "coverage": "8/8",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_taat_0_7": {
+      "coverage": "8/8",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_taat_0_8": {
+      "coverage": "8/8",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_taat_68_9": {
+      "coverage": "2/2",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_taat_68_10": {
+      "coverage": "3/3",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_taat_138_11": {
+      "coverage": "8/8",
+      "fragments": 0,
+      "switches": 0
+    },
+    "ho_taat_138_12": {
+      "coverage": "8/8",
+      "fragments": 0,
+      "switches": 0
+    }
+  }
+}

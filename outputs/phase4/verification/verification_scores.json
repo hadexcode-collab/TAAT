@@ -1,0 +1,214 @@
+{
+  "taat": {
+    "samples": 12,
+    "in_view_thumbs": 100,
+    "covered_thumbs": 83,
+    "fragments": 2,
+    "id_switches": 1,
+    "per_sample": {
+      "amat_60_0": {
+        "coverage": "2/2",
+        "ids": [
+          30
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_60_1": {
+        "coverage": "4/10",
+        "ids": [
+          46
+        ],
+        "fragments": 0,
+        "id_switches": 1
+      },
+      "amat_140_2": {
+        "coverage": "10/10",
+        "ids": [
+          48
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_140_3": {
+        "coverage": "9/9",
+        "ids": [
+          46
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_220_4": {
+        "coverage": "2/2",
+        "ids": [
+          104
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_220_5": {
+        "coverage": "10/10",
+        "ids": [
+          106
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_30_6": {
+        "coverage": "10/10",
+        "ids": [
+          82
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_30_7": {
+        "coverage": "0/10",
+        "ids": [],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_100_8": {
+        "coverage": "9/10",
+        "ids": [
+          196
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_100_9": {
+        "coverage": "10/10",
+        "ids": [
+          231,
+          284
+        ],
+        "fragments": 1,
+        "id_switches": 0
+      },
+      "taat_170_10": {
+        "coverage": "10/10",
+        "ids": [
+          240
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_170_11": {
+        "coverage": "7/7",
+        "ids": [
+          283,
+          291
+        ],
+        "fragments": 1,
+        "id_switches": 0
+      }
+    },
+    "id_switches_auto": 0,
+    "coverage": 0.83
+  },
+  "no_topology": {
+    "samples": 12,
+    "in_view_thumbs": 100,
+    "covered_thumbs": 89,
+    "fragments": 0,
+    "id_switches": 0,
+    "per_sample": {
+      "amat_60_0": {
+        "coverage": "2/2",
+        "ids": [
+          11
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_60_1": {
+        "coverage": "10/10",
+        "ids": [
+          9
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_140_2": {
+        "coverage": "10/10",
+        "ids": [
+          50
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_140_3": {
+        "coverage": "9/9",
+        "ids": [
+          9
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_220_4": {
+        "coverage": "2/2",
+        "ids": [
+          102
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "amat_220_5": {
+        "coverage": "10/10",
+        "ids": [
+          108
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_30_6": {
+        "coverage": "10/10",
+        "ids": [
+          82
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_30_7": {
+        "coverage": "0/10",
+        "ids": [],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_100_8": {
+        "coverage": "10/10",
+        "ids": [
+          211
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_100_9": {
+        "coverage": "10/10",
+        "ids": [
+          235
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_170_10": {
+        "coverage": "10/10",
+        "ids": [
+          292
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      },
+      "taat_170_11": {
+        "coverage": "6/7",
+        "ids": [
+          294
+        ],
+        "fragments": 0,
+        "id_switches": 0
+      }
+    },
+    "id_switches_auto": 0,
+    "coverage": 0.89
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "video": {
+    "path": "data/AMAT_input10.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 10.0,
+    "frame_count": 300
+  },
+  "device": "mps",
+  "model": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024",
+  "config": {
+    "n_frames": 15,
+    "seg_mode": "hires",
+    "stability_max_median_disp_frac": 0.005,
+    "min_observed_frac": 0.2,
+    "road_confirm_ratio": 0.7,
+    "nonroad_confirm_ratio": 0.3,
+    "unknown_enclosure_ratio": 0.8,
+    "boundary_band_frac": 0.12,
+    "appearance_percentile": 99.0,
+    "semantic_offroad_frac": 0.2,
+    "min_component_frac": 0.002,
+    "max_hole_frac": 0.002,
+    "skeleton_scale": 0.25,
+    "pad_frac": 1.0,
+    "spur_length_factor": 1.2,
+    "smooth_sigma_widths": 0.5,
+    "resample_step_px": 5.0,
+    "junction_merge_factor": 1.0,
+    "connector_max_widths": 1.5,
+    "straight_max_turn_deg": 15.0,
+    "straight_max_norm_curv": 0.08,
+    "gate_border_margin_px": 3,
+    "dedup_width_factor": 1.0,
+    "artificial_spur_widths": 1.0,
+    "vanishing_width_frac": 0.5,
+    "uncertain_unknown_frac": 0.15,
+    "reliable_branch_min": 0.6,
+    "off_topology_floor": 0.05,
+    "perspective_width_ratio": 2.0,
+    "occupancy_enable_frac": 0.03,
+    "min_width_px_lane_profile": 60,
+    "coast_seconds": 1.0,
+    "traffic_side": "left",
+    "traffic_side_strength": 0.3
+  },
+  "frames_sampled": [
+    0,
+    21,
+    43,
+    64,
+    85,
+    107,
+    128,
+    150,
+    171,
+    192,
+    214,
+    235,
+    256,
+    278,
+    299
+  ],
+  "camera_stability": {
+    "max_corner_disp_px": [
+      0.0,
+      3.8,
+      8.7,
+      3.9,
+      16.2,
+      2.6,
+      2.9,
+      2.0,
+      1.0,
+      9.3,
+      7.3,
+      4.9,
+      2.1,
+      4.9,
+      3.0
+    ],
+    "ransac_inliers": [
+      3000,
+      479,
+      518,
+      497,
+      500,
+      545,
+      404,
+      472,
+      450,
+      512,
+      465,
+      424,
+      520,
+      442,
+      436
+    ],
+    "median_disp_px": 3.83,
+    "threshold_px": 7.34,
+    "unstable_registered": false
+  },
+  "segmentation_comparison": {
+    "seconds_per_frame": {
+      "default": {
+        "mean": 0.0294,
+        "min": 0.0261,
+        "max": 0.0672
+      },
+      "hires": {
+        "mean": 0.0785,
+        "min": 0.0765,
+        "max": 0.0985
+      }
+    },
+    "road_iou_default_vs_hires": {
+      "mean": 0.9143,
+      "min": 0.8031
+    },
+    "three_state_fractions": {
+      "default": {
+        "non_road": 0.6383,
+        "road_confirmed": 0.344,
+        "road_inferred": 0.0,
+        "unknown": 0.0178,
+        "removed_boundary": 0.0,
+        "manual_road": 0.0,
+        "manual_removed": 0.0
+      },
+      "hires": {
+        "non_road": 0.6353,
+        "road_confirmed": 0.3402,
+        "road_inferred": 0.0,
+        "unknown": 0.0245,
+        "removed_boundary": 0.0,
+        "manual_road": 0.0,
+        "manual_removed": 0.0
+      }
+    },
+    "used_mode": "hires",
+    "note": "no ground truth: IoU measures agreement, not accuracy"
+  },
+  "road_states": {
+    "after_vote": {
+      "non_road": 0.6353,
+      "road_confirmed": 0.3402,
+      "road_inferred": 0.0,
+      "unknown": 0.0245,
+      "removed_boundary": 0.0,
+      "manual_road": 0.0,
+      "manual_removed": 0.0
+    },
+    "after_unknown_resolution": {
+      "non_road": 0.6353,
+      "road_confirmed": 0.3402,
+      "road_inferred": 0.0031,
+      "unknown": 0.0215,
+      "removed_boundary": 0.0,
+      "manual_road": 0.0,
+      "manual_removed": 0.0
+    },
+    "after_boundary_refinement": {
+      "non_road": 0.6353,
+      "road_confirmed": 0.311,
+      "road_inferred": 0.0,
+      "unknown": 0.0215,
+      "removed_boundary": 0.0323,
+      "manual_road": 0.0,
+      "manual_removed": 0.0
+    }
+  },
+  "boundary_refinement": {
+    "band_px": 86.4,
+    "interior_px": 205800,
+    "appearance_threshold_d2": 12.4,
+    "appearance_candidates_px": 35937,
+    "semantic_candidates_px": 2122,
+    "removed_px": 29749
+  },
+  "manual_correction_applied": false,
+  "final_mask_road_fraction": 0.3107,
+  "road_vehicle_occupancy": 0.1157,
+  "topology_summary": {
+    "branches": 1,
+    "main_branches": 1,
+    "kinds": {
+      "straight": 0,
+      "curved": 1,
+      "connector": 0
+    },
+    "junction_clusters": 0,
+    "gates": 2,
+    "routes": 2,
+    "junction_routes": 0
+  },
+  "reliability": {
+    "gates": [
+      {
+        "id": 0,
+        "kind": "far_field_vanishing",
+        "confirmed_exit": true,
+        "reliability": 0.77,
+        "unknown_frac_around": 0.054
+      },
+      {
+        "id": 1,
+        "kind": "image_exit",
+        "confirmed_exit": true,
+        "reliability": 0.962,
+        "unknown_frac_around": 0.0
+      }
+    ],
+    "branches": [
+      {
+        "id": 0,
+        "kind": "curved",
+        "reliability": 0.962
+      }
+    ],
+    "junction_clusters": [],
+    "zone_coverage_of_roadish": {
+      "frenet_branch": 0.646,
+      "junction_multi_route": 0.0,
+      "image_kinematic_fallback": 0.354
+    },
+    "off_topology_prob": {
+      "0": 0.0746,
+      "1": 0.2593
+    }
+  },
+  "scene_class": "curved_road",
+  "timings_s": {
+    "frame_sampling_s": 0.948,
+    "camera_motion_s": 0.424,
+    "registration_background_s": 1.257,
+    "road_mask_s": 0.292,
+    "exoskeleton_s": 0.26,
+    "reliability_s": 0.007,
+    "controller_s": 0.0
+  }
+}

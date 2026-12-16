@@ -1,0 +1,197 @@
+{
+  "scene_class": "curved_road",
+  "utilities": {
+    "camera_motion_compensation": {
+      "enabled": false,
+      "reason": "camera static within threshold; static geometry valid without registration",
+      "evidence": {
+        "median_disp_px": 3.83,
+        "threshold_px": 7.34
+      },
+      "params": {}
+    },
+    "motion_linear": {
+      "enabled": false,
+      "reason": "no straight branches",
+      "evidence": {
+        "branches": []
+      },
+      "params": {
+        "model": "constant velocity along s_w (road widths/frame), lateral d_norm mean-reverting"
+      }
+    },
+    "motion_curvature_aware": {
+      "enabled": true,
+      "reason": "1 curved branch(es)",
+      "evidence": {
+        "branches": [
+          0
+        ],
+        "turn_deg": {
+          "0": -65.5
+        }
+      },
+      "params": {
+        "model": "constant speed along centerline arc (Frenet s), heading from centerline tangent"
+      }
+    },
+    "motion_multi_route": {
+      "enabled": false,
+      "reason": "no junctions: single route per branch",
+      "evidence": {
+        "junction_clusters": 0,
+        "exits_per_gate": {
+          "0": 0,
+          "1": 0
+        }
+      },
+      "params": {
+        "hypotheses": "one per candidate route from the entry gate; prune by lateral/heading consistency"
+      }
+    },
+    "perspective_aware_detection": {
+      "enabled": true,
+      "reason": "road width varies 5.0x across the image (>= 2.0): scale changes with depth",
+      "evidence": {
+        "width_px_p10": 59.0,
+        "width_px_p50": 137.8,
+        "width_px_p90": 296.9,
+        "width_ratio_p90_p10": 5.03
+      },
+      "params": {
+        "far_field_upscale": 3.0,
+        "far_field_rule": "regions where local road width < p50 get tiled/upscaled detection"
+      }
+    },
+    "occlusion_recovery": {
+      "enabled": true,
+      "reason": "vehicle occupancy of road 0.116 >= 0.03",
+      "evidence": {
+        "road_vehicle_occupancy": 0.1157,
+        "unknown_road_frac": 0.0646
+      },
+      "params": {
+        "branch_max_coast_frames": 10,
+        "junction_max_coast_frames": null,
+        "far_field_max_coast_frames": 15,
+        "reacquire_along": "predicted Frenet path / candidate routes"
+      }
+    },
+    "gate_monitoring": {
+      "enabled": true,
+      "reason": "2 gate(s) found",
+      "evidence": {
+        "gates": [
+          {
+            "id": 0,
+            "kind": "far_field_vanishing",
+            "reliability": 0.77,
+            "center": [
+              905.5,
+              381.5
+            ]
+          },
+          {
+            "id": 1,
+            "kind": "image_exit",
+            "reliability": 0.962,
+            "center": [
+              473.9,
+              717.1
+            ]
+          }
+        ]
+      },
+      "params": {
+        "direction": "unknown a priori; learned from observed crossings"
+      }
+    },
+    "behavior_learning": {
+      "gate_direction": {
+        "enabled": true,
+        "reason": "learn which gates act as entries/exits from crossings",
+        "evidence": {
+          "gates": 2
+        },
+        "params": {}
+      },
+      "route_frequency": {
+        "enabled": false,
+        "reason": "no junction routes to learn",
+        "evidence": {
+          "junction_routes": 0
+        },
+        "params": {}
+      },
+      "lateral_lane_profile": {
+        "enabled": true,
+        "reason": "median road width 138px vs min 60px",
+        "evidence": {
+          "width_px_p50": 137.8
+        },
+        "params": {}
+      },
+      "speed_profile": {
+        "enabled": true,
+        "reason": "branches long enough (>=3 widths) to learn speed along s_w",
+        "evidence": {
+          "max_branch_length_widths": 3.53
+        },
+        "params": {}
+      }
+    },
+    "image_kinematic_fallback": {
+      "enabled": true,
+      "reason": "35.4% of road-ish area has no reliable topology; 0 weak branch(es), 0 unconfirmed gate(s)",
+      "evidence": {
+        "zone_coverage": {
+          "frenet_branch": 0.646,
+          "junction_multi_route": 0.0,
+          "image_kinematic_fallback": 0.354
+        },
+        "weak_branches": [],
+        "unconfirmed_gates": []
+      },
+      "params": {
+        "model": "least-squares constant velocity in image px (taat/motion_fallback.py), no Kalman",
+        "selector": "taat.reliability.select_motion_model(zone, branch_map, x, y)"
+      }
+    },
+    "topology_soft_prior": {
+      "enabled": true,
+      "reason": "topology only re-weights: detection runs on the full frame, off-road/unknown pixels keep prior >= 0.05, every source gate reserves off-topology route mass",
+      "evidence": {
+        "off_topology_prob": {
+          "0": 0.0746,
+          "1": 0.2593
+        }
+      },
+      "params": {
+        "road_prior_by_state": "taat.reliability.STATE_PRIOR",
+        "never_masks_detections": true
+      }
+    },
+    "trajectory_topology_refinement": {
+      "enabled": false,
+      "reason": "interface ready (taat/topology_evidence.py); needs vehicle detection + custom tracking first",
+      "evidence": {},
+      "params": {
+        "updates": [
+          "road confidence",
+          "gate entry/exit probability",
+          "route posteriors",
+          "new gate candidates"
+        ]
+      }
+    },
+    "traffic_side_prior": {
+      "enabled": true,
+      "reason": "configurable soft prior: left-hand traffic; weights lateral offset per travel direction, never forbids a state; outweighed by learned gate directions",
+      "evidence": {},
+      "params": {
+        "side": "left",
+        "strength": 0.3
+      }
+    }
+  }
+}

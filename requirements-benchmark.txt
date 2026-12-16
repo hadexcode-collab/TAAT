@@ -1,0 +1,4 @@
+# Optional: only for scripts/phase3_benchmark.py (YOLO11 comparison). AGPL-3.0.
+# YOLO11 weights go in models/ (yolo11n.pt, yolo11s.pt) from the Ultralytics release or the Ultralytics/YOLO11 HF repo.
+-r requirements.txt
+ultralytics>=8.3

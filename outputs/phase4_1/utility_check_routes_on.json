@@ -1,0 +1,62 @@
+{
+  "AMAT_input10": {
+    "k=1": {
+      "image_accel_vs_cv": {
+        "n": 194,
+        "advanced_median": 0.092,
+        "simple_median": 0.442,
+        "advanced_better_frac": 0.845
+      },
+      "best_route_vs_image": {
+        "n": 0,
+        "advanced_median": null,
+        "simple_median": null,
+        "advanced_better_frac": null
+      }
+    },
+    "k=5": {
+      "image_accel_vs_cv": {
+        "n": 122,
+        "advanced_median": 1.049,
+        "simple_median": 2.163,
+        "advanced_better_frac": 0.795
+      },
+      "best_route_vs_image": {
+        "n": 0,
+        "advanced_median": null,
+        "simple_median": null,
+        "advanced_better_frac": null
+      }
+    }
+  },
+  "TAAT_intersection_10fps": {
+    "k=1": {
+      "image_accel_vs_cv": {
+        "n": 254,
+        "advanced_median": 0.261,
+        "simple_median": 0.121,
+        "advanced_better_frac": 0.244
+      },
+      "best_route_vs_image": {
+        "n": 1287,
+        "advanced_median": 0.235,
+        "simple_median": 0.125,
+        "advanced_better_frac": 0.237
+      }
+    },
+    "k=5": {
+      "image_accel_vs_cv": {
+        "n": 248,
+        "advanced_median": 1.338,
+        "simple_median": 0.283,
+        "advanced_better_frac": 0.052
+      },
+      "best_route_vs_image": {
+        "n": 3366,
+        "advanced_median": 0.908,
+        "simple_median": 0.291,
+        "advanced_better_frac": 0.162
+      }
+    }
+  }
+}

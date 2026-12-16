@@ -1,0 +1,26 @@
+# environment / caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# local assistant notes (not part of the submission)
+CLAUDE.md
+
+# not redistributed: model weights (AGPL) and input videos (redistribution rights unconfirmed; place in data/ to rerun)
+models/*.pt
+data/*.mp4
+
+# anything showing frames of the input videos stays local (annotated videos, frame stills, verification crops)
+outputs/**/*.mp4
+outputs/**/*.png
+outputs/**/*.jpg
+*.tmp.mp4
+
+# bulky intermediate phase artefacts (summary reports are kept; outputs/final reports are kept)
+outputs/phase3/*/detections_*.json
+outputs/phase3/benchmark/detections.json
+outputs/phase4*/**/tracks.json
+outputs/phase4*/**/trajectories.csv
+outputs/phase4*/**/evidence_tracks.json
+outputs/phase4/*/variants/

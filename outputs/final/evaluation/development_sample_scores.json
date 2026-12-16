@@ -1,0 +1,229 @@
+{
+  "final_entry_point": {
+    "samples": 12,
+    "in_view_thumbs": 100,
+    "covered_thumbs": 86,
+    "fragments": 2,
+    "id_switches": 2,
+    "duplicate_boxes": 0,
+    "per_sample": {
+      "amat_60_0": {
+        "seq": [
+          31,
+          31,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "2/2",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_60_1": {
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "coverage": "6/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_140_2": {
+        "seq": [
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46,
+          46
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_140_3": {
+        "seq": [
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          -1
+        ],
+        "coverage": "9/9",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_220_4": {
+        "seq": [
+          96,
+          96,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "2/2",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "amat_220_5": {
+        "seq": [
+          101,
+          101,
+          101,
+          101,
+          101,
+          101,
+          101,
+          101,
+          101,
+          101
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_30_6": {
+        "seq": [
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79,
+          79
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_30_7": {
+        "seq": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "coverage": "0/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_100_8": {
+        "seq": [
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          186
+        ],
+        "coverage": "10/10",
+        "fragments": 1,
+        "id_switches": 1,
+        "duplicate_boxes": 0
+      },
+      "taat_100_9": {
+        "seq": [
+          217,
+          217,
+          217,
+          217,
+          217,
+          217,
+          217,
+          217,
+          217,
+          248
+        ],
+        "coverage": "10/10",
+        "fragments": 1,
+        "id_switches": 1,
+        "duplicate_boxes": 0
+      },
+      "taat_170_10": {
+        "seq": [
+          172,
+          172,
+          172,
+          172,
+          172,
+          172,
+          172,
+          172,
+          172,
+          172
+        ],
+        "coverage": "10/10",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      },
+      "taat_170_11": {
+        "seq": [
+          239,
+          239,
+          239,
+          239,
+          239,
+          239,
+          239,
+          -1,
+          -1,
+          -1
+        ],
+        "coverage": "7/7",
+        "fragments": 0,
+        "id_switches": 0,
+        "duplicate_boxes": 0
+      }
+    },
+    "coverage": 0.86
+  }
+}

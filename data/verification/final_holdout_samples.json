@@ -1,0 +1,291 @@
+{
+ "note": "held-out sample, picked from final detections outside development windows",
+ "samples": [
+  {
+   "id": "ho_amat_20_0",
+   "video": "AMAT_input10",
+   "frame": 20,
+   "box": [
+    614.0,
+    345.9,
+    667.7,
+    418.2
+   ],
+   "score": 0.84,
+   "thumb_frames": [
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48
+   ]
+  },
+  {
+   "id": "ho_amat_20_1",
+   "video": "AMAT_input10",
+   "frame": 20,
+   "box": [
+    911.5,
+    348.7,
+    930.8,
+    369.4
+   ],
+   "score": 0.46,
+   "thumb_frames": [
+    20,
+    24,
+    28,
+    32,
+    36,
+    40,
+    44,
+    48
+   ]
+  },
+  {
+   "id": "ho_amat_100_2",
+   "video": "AMAT_input10",
+   "frame": 100,
+   "box": [
+    896.0,
+    352.2,
+    909.4,
+    376.2
+   ],
+   "score": 0.71,
+   "thumb_frames": [
+    100,
+    104,
+    108,
+    112,
+    116,
+    120,
+    124,
+    128
+   ]
+  },
+  {
+   "id": "ho_amat_100_3",
+   "video": "AMAT_input10",
+   "frame": 100,
+   "box": [
+    811.7,
+    336.2,
+    827.7,
+    369.9
+   ],
+   "score": 0.42,
+   "thumb_frames": [
+    100,
+    104,
+    108,
+    112,
+    116,
+    120,
+    124,
+    128
+   ]
+  },
+  {
+   "id": "ho_amat_180_4",
+   "video": "AMAT_input10",
+   "frame": 180,
+   "box": [
+    0.6,
+    402.7,
+    417.6,
+    719.8
+   ],
+   "score": 0.88,
+   "thumb_frames": [
+    180,
+    184,
+    188,
+    192,
+    196,
+    200,
+    204,
+    208
+   ]
+  },
+  {
+   "id": "ho_amat_260_5",
+   "video": "AMAT_input10",
+   "frame": 260,
+   "box": [
+    253.3,
+    320.1,
+    353.6,
+    391.7
+   ],
+   "score": 0.92,
+   "thumb_frames": [
+    260,
+    264,
+    268,
+    272,
+    276,
+    280,
+    284,
+    288
+   ]
+  },
+  {
+   "id": "ho_amat_260_6",
+   "video": "AMAT_input10",
+   "frame": 260,
+   "box": [
+    796.2,
+    351.8,
+    819.2,
+    377.9
+   ],
+   "score": 0.57,
+   "thumb_frames": [
+    260,
+    264,
+    268,
+    272,
+    276,
+    280,
+    284,
+    288
+   ]
+  },
+  {
+   "id": "ho_taat_0_7",
+   "video": "TAAT_intersection_10fps",
+   "frame": 0,
+   "box": [
+    266.4,
+    304.9,
+    292.8,
+    320.6
+   ],
+   "score": 0.63,
+   "thumb_frames": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "ho_taat_0_8",
+   "video": "TAAT_intersection_10fps",
+   "frame": 0,
+   "box": [
+    1154.5,
+    580.2,
+    1197.3,
+    602.4
+   ],
+   "score": 0.43,
+   "thumb_frames": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28
+   ]
+  },
+  {
+   "id": "ho_taat_68_9",
+   "video": "TAAT_intersection_10fps",
+   "frame": 68,
+   "box": [
+    41.2,
+    307.3,
+    61.7,
+    318.8
+   ],
+   "score": 0.53,
+   "thumb_frames": [
+    68,
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96
+   ]
+  },
+  {
+   "id": "ho_taat_68_10",
+   "video": "TAAT_intersection_10fps",
+   "frame": 68,
+   "box": [
+    813.1,
+    546.8,
+    847.4,
+    570.7
+   ],
+   "score": 0.41,
+   "thumb_frames": [
+    68,
+    72,
+    76,
+    80,
+    84,
+    88,
+    92,
+    96
+   ]
+  },
+  {
+   "id": "ho_taat_138_11",
+   "video": "TAAT_intersection_10fps",
+   "frame": 138,
+   "box": [
+    458.9,
+    444.5,
+    489.0,
+    464.4
+   ],
+   "score": 0.61,
+   "thumb_frames": [
+    138,
+    142,
+    146,
+    150,
+    154,
+    158,
+    162,
+    166
+   ]
+  },
+  {
+   "id": "ho_taat_138_12",
+   "video": "TAAT_intersection_10fps",
+   "frame": 138,
+   "box": [
+    1097.9,
+    637.4,
+    1151.6,
+    657.8
+   ],
+   "score": 0.41,
+   "thumb_frames": [
+    138,
+    142,
+    146,
+    150,
+    154,
+    158,
+    162,
+    166
+   ]
+  }
+ ]
+}

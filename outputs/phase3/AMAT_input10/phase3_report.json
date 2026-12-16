@@ -1,0 +1,150 @@
+{
+  "video": {
+    "path": "data/AMAT_input10.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 10.0,
+    "frame_count": 300
+  },
+  "detector": "rtdetr_r18",
+  "device": "mps",
+  "config": {
+    "detector": "rtdetr_r18",
+    "imgsz": 640,
+    "cache_conf": 0.05,
+    "display_conf": 0.25,
+    "size_tiers_px": [
+      16,
+      32,
+      96
+    ],
+    "min_eff_px": 24,
+    "target_eff_px": 32,
+    "tile_sides": [
+      640,
+      480,
+      320
+    ],
+    "tile_margin_heights": 1.0,
+    "max_static_tiles": 8,
+    "coverage_target": 0.85,
+    "max_dynamic_tiles": 2,
+    "min_tile_gain": 0.02,
+    "density_gain": 0.5,
+    "density_sigma_px": 40,
+    "dynamic_seed_conf": 0.25,
+    "nms_iou": 0.5,
+    "nms_ioa": 0.8,
+    "calib_frames": 8,
+    "calib_probe_grid": [
+      3,
+      3
+    ],
+    "size_model_min_boxes": 8
+  },
+  "camera_motion_compensated": false,
+  "size_model": {
+    "slope": 0.9415,
+    "intercept": -322.84,
+    "n": 29,
+    "source": "observed: full frame + 3x3 probe tiles",
+    "residual_std_px": 7.16
+  },
+  "calibration_target_boxes": 29,
+  "tile_plan": {
+    "tiles": [
+      {
+        "core": [
+          320,
+          80,
+          960,
+          720
+        ],
+        "gain_frac": 0.6355,
+        "zoom_vs_native": 0.86,
+        "expected_h_px_center": 53.7
+      },
+      {
+        "core": [
+          0,
+          80,
+          640,
+          720
+        ],
+        "gain_frac": 0.2238,
+        "zoom_vs_native": 0.86,
+        "expected_h_px_center": 53.7
+      }
+    ],
+    "weight_covered_frac": 0.8593,
+    "total_weight": 79118.1
+  },
+  "static_tiles_ref": [
+    [
+      267,
+      27,
+      1013,
+      720
+    ],
+    [
+      0,
+      27,
+      693,
+      720
+    ]
+  ],
+  "planning_s": 5.2,
+  "tiles_per_frame": {
+    "mean": 2.04,
+    "max": 3,
+    "static": 2
+  },
+  "timing_ms_per_frame": {
+    "full": 62.0,
+    "motion": 0.0,
+    "tiles": 121.3,
+    "merge": 0.9,
+    "full_only_total": 62.0,
+    "adaptive_total": 184.2,
+    "adaptive_overhead_x": 2.97
+  },
+  "throughput_fps": {
+    "full_only": 16.13,
+    "adaptive": 5.43
+  },
+  "frames": 300,
+  "detections_full": {
+    "targets_by_size_tier": {
+      "tiny": 57,
+      "small": 801,
+      "medium": 495,
+      "large": 158
+    },
+    "by_class": {
+      "bicycle": 26,
+      "motorcycle": 1485,
+      "person": 2575,
+      "car": 2498,
+      "bus": 186,
+      "truck": 1054
+    },
+    "note": "counts over all frames at score >= 0.25; counts are not accuracy"
+  },
+  "detections_adaptive": {
+    "targets_by_size_tier": {
+      "tiny": 161,
+      "small": 634,
+      "medium": 406,
+      "large": 152
+    },
+    "by_class": {
+      "bicycle": 30,
+      "motorcycle": 1323,
+      "person": 2661,
+      "car": 2657,
+      "bus": 257,
+      "truck": 1028
+    },
+    "note": "counts over all frames at score >= 0.25; counts are not accuracy"
+  }
+}

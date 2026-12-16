@@ -1,0 +1,60 @@
+{
+  "AMAT_input10": {
+    "scene_class": "curved_road",
+    "report": {
+      "branches": 1,
+      "main_branches": 1,
+      "kinds": {
+        "straight": 0,
+        "curved": 1,
+        "connector": 0
+      },
+      "junction_clusters": 0,
+      "gates": 2,
+      "routes": 2,
+      "junction_routes": 0
+    },
+    "enabled": {
+      "camera_motion_compensation": false,
+      "motion_linear": false,
+      "motion_curvature_aware": true,
+      "motion_multi_route": false,
+      "perspective_aware_detection": true,
+      "occlusion_recovery": true,
+      "gate_monitoring": true,
+      "image_kinematic_fallback": true,
+      "topology_soft_prior": true,
+      "trajectory_topology_refinement": false,
+      "traffic_side_prior": true
+    }
+  },
+  "TAAT_intersection_10fps": {
+    "scene_class": "intersection",
+    "report": {
+      "branches": 14,
+      "main_branches": 3,
+      "kinds": {
+        "straight": 0,
+        "curved": 3,
+        "connector": 11
+      },
+      "junction_clusters": 1,
+      "gates": 8,
+      "routes": 56,
+      "junction_routes": 56
+    },
+    "enabled": {
+      "camera_motion_compensation": true,
+      "motion_linear": false,
+      "motion_curvature_aware": true,
+      "motion_multi_route": true,
+      "perspective_aware_detection": true,
+      "occlusion_recovery": true,
+      "gate_monitoring": true,
+      "image_kinematic_fallback": true,
+      "topology_soft_prior": true,
+      "trajectory_topology_refinement": false,
+      "traffic_side_prior": true
+    }
+  }
+}

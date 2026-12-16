@@ -1,0 +1,94 @@
+{
+  "AMAT_input10": {
+    "k=1": {
+      "curvature_aware": {
+        "n": 797,
+        "taat_median": 0.129,
+        "image_median": 0.062,
+        "taat_mean": 0.313,
+        "image_mean": 0.183,
+        "taat_better_frac": 0.353
+      },
+      "all": {
+        "n": 797,
+        "taat_median": 0.129,
+        "image_median": 0.062,
+        "taat_mean": 0.313,
+        "image_mean": 0.183,
+        "taat_better_frac": 0.353
+      }
+    },
+    "k=5": {
+      "curvature_aware": {
+        "n": 727,
+        "taat_median": 0.484,
+        "image_median": 0.338,
+        "taat_mean": 0.953,
+        "image_mean": 0.737,
+        "taat_better_frac": 0.407
+      },
+      "all": {
+        "n": 727,
+        "taat_median": 0.484,
+        "image_median": 0.338,
+        "taat_mean": 0.953,
+        "image_mean": 0.737,
+        "taat_better_frac": 0.407
+      }
+    }
+  },
+  "TAAT_intersection_10fps": {
+    "k=1": {
+      "curvature_aware": {
+        "n": 694,
+        "taat_median": 0.16,
+        "image_median": 0.139,
+        "taat_mean": 0.479,
+        "image_mean": 0.386,
+        "taat_better_frac": 0.444
+      },
+      "multi_route": {
+        "n": 3076,
+        "taat_median": 0.476,
+        "image_median": 0.151,
+        "taat_mean": 1.56,
+        "image_mean": 0.541,
+        "taat_better_frac": 0.229
+      },
+      "all": {
+        "n": 3770,
+        "taat_median": 0.385,
+        "image_median": 0.149,
+        "taat_mean": 1.361,
+        "image_mean": 0.512,
+        "taat_better_frac": 0.269
+      }
+    },
+    "k=5": {
+      "curvature_aware": {
+        "n": 580,
+        "taat_median": 0.469,
+        "image_median": 0.401,
+        "taat_mean": 1.35,
+        "image_mean": 1.2,
+        "taat_better_frac": 0.424
+      },
+      "multi_route": {
+        "n": 2919,
+        "taat_median": 1.315,
+        "image_median": 0.522,
+        "taat_mean": 2.812,
+        "image_mean": 2.001,
+        "taat_better_frac": 0.319
+      },
+      "all": {
+        "n": 3499,
+        "taat_median": 1.189,
+        "image_median": 0.485,
+        "taat_mean": 2.57,
+        "image_mean": 1.869,
+        "taat_better_frac": 0.336
+      }
+    }
+  }
+}

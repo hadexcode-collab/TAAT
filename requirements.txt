@@ -1,0 +1,9 @@
+# Runtime requirements for run_taat.py (system dependency: ffmpeg). Exact tested env: requirements-lock.txt
+torch>=2.3
+torchvision>=0.18  # RT-DETR / SegFormer preprocessing backend used for all measured results
+transformers>=4.44
+opencv-python>=4.9
+numpy>=1.26
+pillow>=10
+scikit-image>=0.24
+scipy>=1.11        # Hungarian solver (linear_sum_assignment) for association

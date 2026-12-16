@@ -1,0 +1,109 @@
+{
+  "video": {
+    "path": "data/AMAT_input10.mp4",
+    "width": 1280,
+    "height": 720,
+    "fps": 10.0,
+    "frame_count": 300
+  },
+  "hardware": {
+    "machine": "arm64",
+    "processor": "arm",
+    "python": "3.12.7",
+    "torch": "2.15.0",
+    "device": "mps"
+  },
+  "model": "nvidia/segformer-b0-finetuned-cityscapes-1024-1024",
+  "model_load_seconds": 5.73,
+  "inference_seconds_per_frame": {
+    "mean": 0.0314,
+    "min": 0.0303,
+    "max": 0.0337,
+    "note": "after 1 warm-up frame; includes preprocessing, upsampling to 1280x720 and argmax"
+  },
+  "cpu_inference_seconds_per_frame": {
+    "mean": 0.1844,
+    "min": 0.1818,
+    "max": 0.187
+  },
+  "frames": [
+    {
+      "frame_index": 0,
+      "seconds": 0.0337,
+      "road_fraction": 0.3262,
+      "vehicle_fraction": 0.0806,
+      "top_classes": {
+        "vegetation": 0.4243,
+        "road": 0.3262,
+        "terrain": 0.0801,
+        "car": 0.0639,
+        "sky": 0.0606,
+        "pole": 0.0137
+      }
+    },
+    {
+      "frame_index": 75,
+      "seconds": 0.0313,
+      "road_fraction": 0.328,
+      "vehicle_fraction": 0.0544,
+      "top_classes": {
+        "vegetation": 0.4412,
+        "road": 0.328,
+        "terrain": 0.0763,
+        "sky": 0.0597,
+        "car": 0.0424,
+        "pole": 0.0157
+      }
+    },
+    {
+      "frame_index": 150,
+      "seconds": 0.0308,
+      "road_fraction": 0.3032,
+      "vehicle_fraction": 0.0877,
+      "top_classes": {
+        "vegetation": 0.4383,
+        "road": 0.3032,
+        "terrain": 0.084,
+        "car": 0.0787,
+        "sky": 0.0586,
+        "pole": 0.0168
+      }
+    },
+    {
+      "frame_index": 224,
+      "seconds": 0.0309,
+      "road_fraction": 0.3289,
+      "vehicle_fraction": 0.0476,
+      "top_classes": {
+        "vegetation": 0.421,
+        "road": 0.3289,
+        "terrain": 0.0963,
+        "sky": 0.0598,
+        "car": 0.0303,
+        "pole": 0.0192
+      }
+    },
+    {
+      "frame_index": 299,
+      "seconds": 0.0303,
+      "road_fraction": 0.3228,
+      "vehicle_fraction": 0.0519,
+      "top_classes": {
+        "vegetation": 0.4432,
+        "road": 0.3228,
+        "terrain": 0.0911,
+        "sky": 0.0592,
+        "car": 0.0519,
+        "wall": 0.0154
+      }
+    }
+  ],
+  "aggregated_mask": {
+    "road_fraction": 0.3503,
+    "components": 1,
+    "component_areas_px": [
+      322847
+    ],
+    "background_regions": 1
+  }
+}

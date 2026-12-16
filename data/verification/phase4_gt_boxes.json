@@ -1,0 +1,1127 @@
+{
+ "note": "Ground-truth boxes of the 12 verified sample vehicles at each thumbnail frame, frozen from the manually verified ID readings (phase4_labels.json) on the runs they were read from. box=null: vehicle in view but not boxed by either verified run (position not recorded) or out of view (in_view=false).",
+ "samples": {
+  "amat_60_0": {
+   "video": "AMAT_input10",
+   "thumbs": [
+    {
+     "frame": 60,
+     "in_view": true,
+     "box": [
+      401.1,
+      338.2,
+      462.9,
+      439.3
+     ]
+    },
+    {
+     "frame": 64,
+     "in_view": true,
+     "box": [
+      42.0,
+      360.9,
+      116.4,
+      487.7
+     ]
+    },
+    {
+     "frame": 68,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 72,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 76,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 80,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 84,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 88,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 92,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 96,
+     "in_view": false,
+     "box": null
+    }
+   ],
+   "vehicle_class_note": "scooter leaves view at left after f64"
+  },
+  "amat_60_1": {
+   "video": "AMAT_input10",
+   "thumbs": [
+    {
+     "frame": 60,
+     "in_view": true,
+     "box": [
+      911.3,
+      349.8,
+      930.0,
+      369.9
+     ]
+    },
+    {
+     "frame": 64,
+     "in_view": true,
+     "box": [
+      913.6,
+      343.8,
+      930.9,
+      370.0
+     ]
+    },
+    {
+     "frame": 68,
+     "in_view": true,
+     "box": [
+      913.1,
+      347.1,
+      929.5,
+      368.2
+     ]
+    },
+    {
+     "frame": 72,
+     "in_view": true,
+     "box": [
+      914.0,
+      341.7,
+      931.4,
+      368.8
+     ]
+    },
+    {
+     "frame": 76,
+     "in_view": true,
+     "box": [
+      913.9,
+      341.6,
+      930.7,
+      369.1
+     ]
+    },
+    {
+     "frame": 80,
+     "in_view": true,
+     "box": [
+      914.6,
+      340.3,
+      930.4,
+      369.5
+     ]
+    },
+    {
+     "frame": 84,
+     "in_view": true,
+     "box": [
+      914.3,
+      342.9,
+      929.8,
+      370.4
+     ]
+    },
+    {
+     "frame": 88,
+     "in_view": true,
+     "box": [
+      911.8,
+      341.7,
+      929.8,
+      368.5
+     ]
+    },
+    {
+     "frame": 92,
+     "in_view": true,
+     "box": [
+      915.5,
+      341.6,
+      928.4,
+      369.7
+     ]
+    },
+    {
+     "frame": 96,
+     "in_view": true,
+     "box": [
+      913.5,
+      342.2,
+      930.7,
+      369.5
+     ]
+    }
+   ],
+   "vehicle_class_note": "slow far-field rider in a 3-rider cluster; TAAT 46 moves from the right neighbour onto the sample at ~f84"
+  },
+  "amat_140_2": {
+   "video": "AMAT_input10",
+   "thumbs": [
+    {
+     "frame": 140,
+     "in_view": true,
+     "box": [
+      830.8,
+      356.6,
+      866.8,
+      410.2
+     ]
+    },
+    {
+     "frame": 144,
+     "in_view": true,
+     "box": [
+      821.2,
+      353.2,
+      857.7,
+      414.1
+     ]
+    },
+    {
+     "frame": 148,
+     "in_view": true,
+     "box": [
+      806.8,
+      356.3,
+      844.9,
+      423.3
+     ]
+    },
+    {
+     "frame": 152,
+     "in_view": true,
+     "box": [
+      790.8,
+      359.8,
+      834.1,
+      434.4
+     ]
+    },
+    {
+     "frame": 156,
+     "in_view": true,
+     "box": [
+      770.6,
+      354.5,
+      824.1,
+      447.2
+     ]
+    },
+    {
+     "frame": 160,
+     "in_view": true,
+     "box": [
+      740.8,
+      361.7,
+      806.0,
+      465.5
+     ]
+    },
+    {
+     "frame": 164,
+     "in_view": true,
+     "box": [
+      696.8,
+      363.0,
+      784.0,
+      491.4
+     ]
+    },
+    {
+     "frame": 168,
+     "in_view": true,
+     "box": [
+      628.8,
+      370.8,
+      745.7,
+      528.5
+     ]
+    },
+    {
+     "frame": 172,
+     "in_view": true,
+     "box": [
+      509.7,
+      362.2,
+      694.7,
+      594.0
+     ]
+    },
+    {
+     "frame": 176,
+     "in_view": true,
+     "box": [
+      276.8,
+      368.7,
+      607.2,
+      718.1
+     ]
+    }
+   ],
+   "vehicle_class_note": ""
+  },
+  "amat_140_3": {
+   "video": "AMAT_input10",
+   "thumbs": [
+    {
+     "frame": 140,
+     "in_view": true,
+     "box": [
+      908.0,
+      351.2,
+      921.3,
+      374.9
+     ]
+    },
+    {
+     "frame": 144,
+     "in_view": true,
+     "box": [
+      905.2,
+      349.7,
+      922.3,
+      375.6
+     ]
+    },
+    {
+     "frame": 148,
+     "in_view": true,
+     "box": [
+      901.1,
+      345.5,
+      921.2,
+      376.0
+     ]
+    },
+    {
+     "frame": 152,
+     "in_view": true,
+     "box": [
+      897.9,
+      344.7,
+      920.9,
+      381.9
+     ]
+    },
+    {
+     "frame": 156,
+     "in_view": true,
+     "box": [
+      891.8,
+      350.3,
+      918.0,
+      387.3
+     ]
+    },
+    {
+     "frame": 160,
+     "in_view": true,
+     "box": [
+      880.4,
+      352.0,
+      908.3,
+      394.0
+     ]
+    },
+    {
+     "frame": 164,
+     "in_view": true,
+     "box": [
+      853.3,
+      352.0,
+      887.7,
+      402.6
+     ]
+    },
+    {
+     "frame": 168,
+     "in_view": true,
+     "box": [
+      802.0,
+      348.9,
+      848.5,
+      415.5
+     ]
+    },
+    {
+     "frame": 172,
+     "in_view": true,
+     "box": [
+      699.0,
+      346.2,
+      768.4,
+      435.8
+     ]
+    },
+    {
+     "frame": 176,
+     "in_view": false,
+     "box": null
+    }
+   ],
+   "vehicle_class_note": "same physical scooter as amat_60_1, later window"
+  },
+  "amat_220_4": {
+   "video": "AMAT_input10",
+   "thumbs": [
+    {
+     "frame": 220,
+     "in_view": true,
+     "box": [
+      423.0,
+      338.2,
+      506.3,
+      410.0
+     ]
+    },
+    {
+     "frame": 224,
+     "in_view": true,
+     "box": [
+      117.6,
+      322.9,
+      286.4,
+      434.0
+     ]
+    },
+    {
+     "frame": 228,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 232,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 236,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 240,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 244,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 248,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 252,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 256,
+     "in_view": false,
+     "box": null
+    }
+   ],
+   "vehicle_class_note": ""
+  },
+  "amat_220_5": {
+   "video": "AMAT_input10",
+   "thumbs": [
+    {
+     "frame": 220,
+     "in_view": true,
+     "box": [
+      871.8,
+      347.2,
+      879.8,
+      362.6
+     ]
+    },
+    {
+     "frame": 224,
+     "in_view": true,
+     "box": [
+      869.5,
+      339.1,
+      878.6,
+      363.3
+     ]
+    },
+    {
+     "frame": 228,
+     "in_view": true,
+     "box": [
+      865.2,
+      353.0,
+      880.1,
+      365.5
+     ]
+    },
+    {
+     "frame": 232,
+     "in_view": true,
+     "box": [
+      866.0,
+      338.3,
+      877.8,
+      361.6
+     ]
+    },
+    {
+     "frame": 236,
+     "in_view": true,
+     "box": [
+      863.2,
+      337.5,
+      874.9,
+      361.0
+     ]
+    },
+    {
+     "frame": 240,
+     "in_view": true,
+     "box": [
+      857.5,
+      348.2,
+      871.0,
+      368.1
+     ]
+    },
+    {
+     "frame": 244,
+     "in_view": true,
+     "box": [
+      849.6,
+      347.4,
+      864.4,
+      368.5
+     ]
+    },
+    {
+     "frame": 248,
+     "in_view": true,
+     "box": [
+      837.5,
+      346.9,
+      854.1,
+      370.3
+     ]
+    },
+    {
+     "frame": 252,
+     "in_view": true,
+     "box": [
+      825.8,
+      345.1,
+      841.9,
+      371.9
+     ]
+    },
+    {
+     "frame": 256,
+     "in_view": true,
+     "box": [
+      813.5,
+      349.5,
+      830.4,
+      374.2
+     ]
+    }
+   ],
+   "vehicle_class_note": ""
+  },
+  "taat_30_6": {
+   "video": "TAAT_intersection_10fps",
+   "thumbs": [
+    {
+     "frame": 30,
+     "in_view": true,
+     "box": [
+      260.6,
+      288.7,
+      286.0,
+      304.0
+     ]
+    },
+    {
+     "frame": 34,
+     "in_view": true,
+     "box": [
+      238.7,
+      289.3,
+      260.3,
+      305.2
+     ]
+    },
+    {
+     "frame": 38,
+     "in_view": true,
+     "box": [
+      211.0,
+      290.5,
+      232.5,
+      308.6
+     ]
+    },
+    {
+     "frame": 42,
+     "in_view": true,
+     "box": [
+      183.0,
+      294.4,
+      206.9,
+      310.9
+     ]
+    },
+    {
+     "frame": 46,
+     "in_view": true,
+     "box": [
+      155.5,
+      297.8,
+      178.3,
+      312.2
+     ]
+    },
+    {
+     "frame": 50,
+     "in_view": true,
+     "box": [
+      127.5,
+      296.4,
+      149.2,
+      312.8
+     ]
+    },
+    {
+     "frame": 54,
+     "in_view": true,
+     "box": [
+      100.7,
+      298.0,
+      122.3,
+      312.7
+     ]
+    },
+    {
+     "frame": 58,
+     "in_view": true,
+     "box": [
+      70.9,
+      296.9,
+      94.3,
+      311.7
+     ]
+    },
+    {
+     "frame": 62,
+     "in_view": true,
+     "box": [
+      44.9,
+      296.0,
+      65.7,
+      310.1
+     ]
+    },
+    {
+     "frame": 66,
+     "in_view": true,
+     "box": [
+      17.9,
+      290.0,
+      35.6,
+      307.4
+     ]
+    }
+   ],
+   "vehicle_class_note": ""
+  },
+  "taat_30_7": {
+   "video": "TAAT_intersection_10fps",
+   "thumbs": [
+    {
+     "frame": 30,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 34,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 38,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 42,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 46,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 50,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 54,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 58,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 62,
+     "in_view": true,
+     "box": null
+    },
+    {
+     "frame": 66,
+     "in_view": true,
+     "box": null
+    }
+   ],
+   "vehicle_class_note": "tracked internally in both runs (49 obs) but hidden: aggregated class car 0.40 / truck 0.21 / motorcycle 0.39"
+  },
+  "taat_100_8": {
+   "video": "TAAT_intersection_10fps",
+   "thumbs": [
+    {
+     "frame": 100,
+     "in_view": true,
+     "box": [
+      357.0,
+      141.9,
+      366.9,
+      155.8
+     ]
+    },
+    {
+     "frame": 104,
+     "in_view": true,
+     "box": [
+      352.3,
+      145.7,
+      362.2,
+      160.0
+     ]
+    },
+    {
+     "frame": 108,
+     "in_view": true,
+     "box": [
+      347.3,
+      150.4,
+      357.8,
+      164.2
+     ]
+    },
+    {
+     "frame": 112,
+     "in_view": true,
+     "box": [
+      342.8,
+      152.4,
+      354.2,
+      166.9
+     ]
+    },
+    {
+     "frame": 116,
+     "in_view": true,
+     "box": [
+      338.5,
+      155.1,
+      349.6,
+      169.8
+     ]
+    },
+    {
+     "frame": 120,
+     "in_view": true,
+     "box": [
+      335.0,
+      158.6,
+      345.8,
+      172.5
+     ]
+    },
+    {
+     "frame": 124,
+     "in_view": true,
+     "box": [
+      332.6,
+      161.1,
+      342.4,
+      174.1
+     ]
+    },
+    {
+     "frame": 128,
+     "in_view": true,
+     "box": [
+      330.0,
+      161.8,
+      339.8,
+      173.5
+     ]
+    },
+    {
+     "frame": 132,
+     "in_view": true,
+     "box": [
+      328.5,
+      162.7,
+      338.2,
+      172.8
+     ]
+    },
+    {
+     "frame": 136,
+     "in_view": true,
+     "box": [
+      302.0,
+      176.6,
+      319.3,
+      195.7
+     ]
+    }
+   ],
+   "vehicle_class_note": ""
+  },
+  "taat_100_9": {
+   "video": "TAAT_intersection_10fps",
+   "thumbs": [
+    {
+     "frame": 100,
+     "in_view": true,
+     "box": [
+      1148.7,
+      547.5,
+      1191.9,
+      569.5
+     ]
+    },
+    {
+     "frame": 104,
+     "in_view": true,
+     "box": [
+      1143.8,
+      546.4,
+      1182.8,
+      567.7
+     ]
+    },
+    {
+     "frame": 108,
+     "in_view": true,
+     "box": [
+      1131.1,
+      544.5,
+      1173.2,
+      565.1
+     ]
+    },
+    {
+     "frame": 112,
+     "in_view": true,
+     "box": [
+      1123.6,
+      543.2,
+      1165.7,
+      562.4
+     ]
+    },
+    {
+     "frame": 116,
+     "in_view": true,
+     "box": [
+      1119.9,
+      538.5,
+      1164.1,
+      559.2
+     ]
+    },
+    {
+     "frame": 120,
+     "in_view": true,
+     "box": [
+      1112.1,
+      536.7,
+      1147.2,
+      557.6
+     ]
+    },
+    {
+     "frame": 124,
+     "in_view": true,
+     "box": [
+      1098.6,
+      534.6,
+      1135.9,
+      556.1
+     ]
+    },
+    {
+     "frame": 128,
+     "in_view": true,
+     "box": [
+      1082.5,
+      533.3,
+      1121.8,
+      553.7
+     ]
+    },
+    {
+     "frame": 132,
+     "in_view": true,
+     "box": [
+      1066.9,
+      528.0,
+      1097.3,
+      547.5
+     ]
+    },
+    {
+     "frame": 136,
+     "in_view": true,
+     "box": [
+      1058.0,
+      521.8,
+      1101.8,
+      543.9
+     ]
+    }
+   ],
+   "vehicle_class_note": "TAAT: new duplicate track 284 takes the sample at f136 while 231 drifts onto the neighbouring bike (identity error on the neighbour, not in this sample's count)"
+  },
+  "taat_170_10": {
+   "video": "TAAT_intersection_10fps",
+   "thumbs": [
+    {
+     "frame": 170,
+     "in_view": true,
+     "box": [
+      541.7,
+      331.4,
+      569.8,
+      346.3
+     ]
+    },
+    {
+     "frame": 174,
+     "in_view": true,
+     "box": [
+      503.0,
+      333.2,
+      551.0,
+      347.0
+     ]
+    },
+    {
+     "frame": 178,
+     "in_view": true,
+     "box": [
+      459.0,
+      333.2,
+      487.5,
+      347.5
+     ]
+    },
+    {
+     "frame": 182,
+     "in_view": true,
+     "box": [
+      418.6,
+      333.6,
+      447.9,
+      347.1
+     ]
+    },
+    {
+     "frame": 186,
+     "in_view": true,
+     "box": [
+      373.4,
+      331.0,
+      401.7,
+      345.0
+     ]
+    },
+    {
+     "frame": 190,
+     "in_view": true,
+     "box": [
+      329.0,
+      327.5,
+      376.9,
+      342.2
+     ]
+    },
+    {
+     "frame": 194,
+     "in_view": true,
+     "box": [
+      291.5,
+      321.9,
+      319.7,
+      337.5
+     ]
+    },
+    {
+     "frame": 198,
+     "in_view": true,
+     "box": [
+      252.2,
+      319.0,
+      278.5,
+      333.7
+     ]
+    },
+    {
+     "frame": 202,
+     "in_view": true,
+     "box": [
+      220.6,
+      314.9,
+      245.2,
+      331.0
+     ]
+    },
+    {
+     "frame": 206,
+     "in_view": true,
+     "box": [
+      189.3,
+      312.6,
+      212.4,
+      327.6
+     ]
+    }
+   ],
+   "vehicle_class_note": ""
+  },
+  "taat_170_11": {
+   "video": "TAAT_intersection_10fps",
+   "thumbs": [
+    {
+     "frame": 170,
+     "in_view": true,
+     "box": [
+      892.2,
+      598.2,
+      941.5,
+      621.2
+     ]
+    },
+    {
+     "frame": 174,
+     "in_view": true,
+     "box": [
+      873.0,
+      596.0,
+      912.6,
+      615.0
+     ]
+    },
+    {
+     "frame": 178,
+     "in_view": true,
+     "box": [
+      823.2,
+      582.2,
+      871.4,
+      605.0
+     ]
+    },
+    {
+     "frame": 182,
+     "in_view": true,
+     "box": [
+      790.5,
+      560.4,
+      843.2,
+      596.5
+     ]
+    },
+    {
+     "frame": 186,
+     "in_view": true,
+     "box": [
+      751.5,
+      566.2,
+      775.7,
+      584.8
+     ]
+    },
+    {
+     "frame": 190,
+     "in_view": true,
+     "box": [
+      708.2,
+      552.0,
+      720.8,
+      569.6
+     ]
+    },
+    {
+     "frame": 194,
+     "in_view": true,
+     "box": [
+      667.7,
+      539.8,
+      698.7,
+      561.2
+     ]
+    },
+    {
+     "frame": 198,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 202,
+     "in_view": false,
+     "box": null
+    },
+    {
+     "frame": 206,
+     "in_view": false,
+     "box": null
+    }
+   ],
+   "vehicle_class_note": "TAAT: two visible tracks (283, 291) on the same motorcycle alternate (duplicate). f198+ viewport jumps to a crowd: not verifiable"
+  }
+ }
+}

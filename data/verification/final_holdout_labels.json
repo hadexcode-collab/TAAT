@@ -1,0 +1,18 @@
+{
+  "note": "Independent held-out evaluation of the frozen final pipeline (outputs/final), read once by visual inspection (Claude) of outputs/final/evaluation/holdout/*.png, 2026-12-16. Windows outside all development windows. Per thumbnail (every 4 frames, 8 per sample): visible ID on the sample vehicle; 0 = in view but no visible box; -1 = out of view or not verifiable. switches = sample received an ID that had been on another vehicle (checked against track positions when adjacent).",
+  "samples": {
+    "ho_amat_20_0":   {"ids": [13, 13, 13, 13, -1, -1, -1, -1], "switches": 0, "comment": "leaves view after f32"},
+    "ho_amat_20_1":   {"ids": [0, 11, 0, 0, 0, 9, 9, 9], "switches": 0, "comment": "far-field waiting cluster: track 9 was on the sample from f20 but hidden until f37 (fragment, not switch); track 11 drifted to the neighbour at f28 (identity error on the neighbour)"},
+    "ho_amat_100_2":  {"ids": [46, 46, 46, 46, 46, 46, 46, 46], "switches": 0},
+    "ho_amat_100_3":  {"ids": [0, 0, 61, 61, 61, 61, 61, -1], "switches": 0, "comment": "visible from f108 (confirmation + movement evidence)"},
+    "ho_amat_180_4":  {"ids": [46, -1, -1, -1, -1, -1, -1, -1], "switches": 0, "comment": "near-field rider leaves view"},
+    "ho_amat_260_5":  {"ids": [86, 86, -1, -1, -1, -1, -1, -1], "switches": 0},
+    "ho_amat_260_6":  {"ids": [101, 101, 101, 101, 101, 101, 101, 101], "switches": 0},
+    "ho_taat_0_7":    {"ids": [29, 29, 29, 29, 29, 29, 29, 29], "switches": 0},
+    "ho_taat_0_8":    {"ids": [52, 52, 52, 52, 52, 52, 52, 52], "switches": 0, "comment": "dense queue"},
+    "ho_taat_68_9":   {"ids": [54, 54, -1, -1, -1, -1, -1, -1], "switches": 0, "comment": "leaves the 300 px viewport after f72: not verifiable"},
+    "ho_taat_68_10":  {"ids": [173, 173, 173, -1, -1, -1, -1, -1], "switches": 0, "comment": "dense crowd: vehicle identity not verifiable by eye from f80"},
+    "ho_taat_138_11": {"ids": [139, 139, 139, 139, 139, 139, 139, 139], "switches": 0},
+    "ho_taat_138_12": {"ids": [239, 239, 239, 239, 239, 239, 239, 239], "switches": 0}
+  }
+}

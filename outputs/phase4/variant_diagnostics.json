@@ -1,0 +1,503 @@
+{
+ "AMAT_input10": {
+  "all_on": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 133,
+   "tracks_unconfirmed": 31,
+   "tracks_confirmed": 102,
+   "confirmed_never_moved (parked/stationary, hidden)": 7,
+   "moved_but_non_target (hidden)": 64,
+   "visible_target_tracks": 31,
+   "visible_track_length_frames": {
+    "mean": 42.4,
+    "median": 33.0,
+    "max": 135
+   },
+   "visible_observations": 1313,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 28,
+    "visible_tracks_ending_mid_scene": 5,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "exit_gate": 7,
+    "left_view": 19,
+    "missed>5": 3,
+    "uncertainty_exhausted": 2
+   },
+   "observation_states": {
+    "tentative": 245,
+    "confirmed": 3800,
+    "stopped": 12
+   },
+   "prediction_modes_used_on_matches": {
+    "curvature_aware": 712,
+    "image_kinematic": 3212
+   },
+   "tracking_ms_per_frame": {
+    "mean": 9.64,
+    "median": 9.58,
+    "max": 20.07
+   },
+   "tracking_fps": 103.7
+  },
+  "no_topo_motion": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 135,
+   "tracks_unconfirmed": 32,
+   "tracks_confirmed": 103,
+   "confirmed_never_moved (parked/stationary, hidden)": 7,
+   "moved_but_non_target (hidden)": 64,
+   "visible_target_tracks": 32,
+   "visible_track_length_frames": {
+    "mean": 38.8,
+    "median": 29.0,
+    "max": 181
+   },
+   "visible_observations": 1240,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 29,
+    "visible_tracks_ending_mid_scene": 8,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "exit_gate": 6,
+    "left_view": 17,
+    "uncertainty_exhausted": 4,
+    "missed>5": 4,
+    "video_end": 1
+   },
+   "observation_states": {
+    "tentative": 247,
+    "confirmed": 3811,
+    "stopped": 10
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 3933
+   },
+   "tracking_ms_per_frame": {
+    "mean": 6.9,
+    "median": 6.91,
+    "max": 14.3
+   },
+   "tracking_fps": 144.8
+  },
+  "no_topo_cost": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 139,
+   "tracks_unconfirmed": 40,
+   "tracks_confirmed": 99,
+   "confirmed_never_moved (parked/stationary, hidden)": 5,
+   "moved_but_non_target (hidden)": 63,
+   "visible_target_tracks": 30,
+   "visible_track_length_frames": {
+    "mean": 40.5,
+    "median": 30.5,
+    "max": 186
+   },
+   "visible_observations": 1214,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 27,
+    "visible_tracks_ending_mid_scene": 6,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "uncertainty_exhausted": 2,
+    "missed>15": 1,
+    "left_view": 18,
+    "exit_gate": 5,
+    "missed>5": 2,
+    "video_end": 2
+   },
+   "observation_states": {
+    "tentative": 249,
+    "confirmed": 3842,
+    "stopped": 12
+   },
+   "prediction_modes_used_on_matches": {
+    "curvature_aware": 692,
+    "image_kinematic": 3272
+   },
+   "tracking_ms_per_frame": {
+    "mean": 8.7,
+    "median": 8.78,
+    "max": 15.35
+   },
+   "tracking_fps": 115.0
+  },
+  "no_exit_gates": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 134,
+   "tracks_unconfirmed": 38,
+   "tracks_confirmed": 96,
+   "confirmed_never_moved (parked/stationary, hidden)": 6,
+   "moved_but_non_target (hidden)": 61,
+   "visible_target_tracks": 29,
+   "visible_track_length_frames": {
+    "mean": 39.6,
+    "median": 29.0,
+    "max": 183
+   },
+   "visible_observations": 1149,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 27,
+    "visible_tracks_ending_mid_scene": 5,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "left_view": 23,
+    "missed>5": 4,
+    "uncertainty_exhausted": 1,
+    "video_end": 1
+   },
+   "observation_states": {
+    "tentative": 240,
+    "confirmed": 3841,
+    "stopped": 18
+   },
+   "prediction_modes_used_on_matches": {
+    "curvature_aware": 750,
+    "image_kinematic": 3215
+   },
+   "tracking_ms_per_frame": {
+    "mean": 9.6,
+    "median": 9.26,
+    "max": 18.77
+   },
+   "tracking_fps": 104.2
+  },
+  "exit_gates_only": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 135,
+   "tracks_unconfirmed": 32,
+   "tracks_confirmed": 103,
+   "confirmed_never_moved (parked/stationary, hidden)": 7,
+   "moved_but_non_target (hidden)": 64,
+   "visible_target_tracks": 32,
+   "visible_track_length_frames": {
+    "mean": 38.8,
+    "median": 29.0,
+    "max": 181
+   },
+   "visible_observations": 1240,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 29,
+    "visible_tracks_ending_mid_scene": 8,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "exit_gate": 6,
+    "left_view": 17,
+    "uncertainty_exhausted": 4,
+    "missed>5": 4,
+    "video_end": 1
+   },
+   "observation_states": {
+    "tentative": 247,
+    "confirmed": 3811,
+    "stopped": 10
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 3933
+   },
+   "tracking_ms_per_frame": {
+    "mean": 7.07,
+    "median": 6.87,
+    "max": 67.58
+   },
+   "tracking_fps": 141.4
+  },
+  "topology_off": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 134,
+   "tracks_unconfirmed": 33,
+   "tracks_confirmed": 101,
+   "confirmed_never_moved (parked/stationary, hidden)": 6,
+   "moved_but_non_target (hidden)": 67,
+   "visible_target_tracks": 28,
+   "visible_track_length_frames": {
+    "mean": 43.6,
+    "median": 33.5,
+    "max": 178
+   },
+   "visible_observations": 1220,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 25,
+    "visible_tracks_ending_mid_scene": 5,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "left_view": 23,
+    "uncertainty_exhausted": 2,
+    "missed>5": 2,
+    "video_end": 1
+   },
+   "observation_states": {
+    "tentative": 248,
+    "confirmed": 3872,
+    "stopped": 8
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 3994
+   },
+   "tracking_ms_per_frame": {
+    "mean": 6.94,
+    "median": 6.84,
+    "max": 14.2
+   },
+   "tracking_fps": 144.2
+  }
+ },
+ "TAAT_intersection_10fps": {
+  "all_on": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 392,
+   "tracks_unconfirmed": 123,
+   "tracks_confirmed": 269,
+   "confirmed_never_moved (parked/stationary, hidden)": 31,
+   "moved_but_non_target (hidden)": 128,
+   "visible_target_tracks": 107,
+   "visible_track_length_frames": {
+    "mean": 77.4,
+    "median": 64.0,
+    "max": 220
+   },
+   "visible_observations": 8277,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 79,
+    "visible_tracks_ending_mid_scene": 24,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "video_end": 41,
+    "exit_gate": 8,
+    "uncertainty_exhausted": 21,
+    "left_view": 32,
+    "missed>5": 5
+   },
+   "observation_states": {
+    "tentative": 690,
+    "confirmed": 20959,
+    "stopped": 940
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 21577,
+    "curvature_aware": 480,
+    "multi_route": 140
+   },
+   "tracking_ms_per_frame": {
+    "mean": 103.71,
+    "median": 100.63,
+    "max": 146.06
+   },
+   "tracking_fps": 9.6
+  },
+  "no_topo_motion": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 399,
+   "tracks_unconfirmed": 131,
+   "tracks_confirmed": 268,
+   "confirmed_never_moved (parked/stationary, hidden)": 32,
+   "moved_but_non_target (hidden)": 131,
+   "visible_target_tracks": 104,
+   "visible_track_length_frames": {
+    "mean": 73.4,
+    "median": 64.5,
+    "max": 220
+   },
+   "visible_observations": 7633,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 81,
+    "visible_tracks_ending_mid_scene": 23,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "uncertainty_exhausted": 19,
+    "exit_gate": 9,
+    "left_view": 27,
+    "video_end": 42,
+    "missed>5": 7
+   },
+   "observation_states": {
+    "tentative": 695,
+    "confirmed": 21197,
+    "stopped": 864
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 22357
+   },
+   "tracking_ms_per_frame": {
+    "mean": 53.03,
+    "median": 53.13,
+    "max": 68.26
+   },
+   "tracking_fps": 18.9
+  },
+  "no_topo_cost": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 396,
+   "tracks_unconfirmed": 116,
+   "tracks_confirmed": 280,
+   "confirmed_never_moved (parked/stationary, hidden)": 38,
+   "moved_but_non_target (hidden)": 124,
+   "visible_target_tracks": 115,
+   "visible_track_length_frames": {
+    "mean": 68.4,
+    "median": 59.0,
+    "max": 220
+   },
+   "visible_observations": 7868,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 90,
+    "visible_tracks_ending_mid_scene": 27,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "video_end": 43,
+    "exit_gate": 9,
+    "uncertainty_exhausted": 21,
+    "left_view": 34,
+    "missed>5": 8
+   },
+   "observation_states": {
+    "tentative": 704,
+    "confirmed": 21157,
+    "stopped": 826
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 21694,
+    "curvature_aware": 472,
+    "multi_route": 125
+   },
+   "tracking_ms_per_frame": {
+    "mean": 102.84,
+    "median": 100.26,
+    "max": 139.02
+   },
+   "tracking_fps": 9.7
+  },
+  "no_exit_gates": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 379,
+   "tracks_unconfirmed": 113,
+   "tracks_confirmed": 266,
+   "confirmed_never_moved (parked/stationary, hidden)": 33,
+   "moved_but_non_target (hidden)": 129,
+   "visible_target_tracks": 101,
+   "visible_track_length_frames": {
+    "mean": 80.6,
+    "median": 70.0,
+    "max": 220
+   },
+   "visible_observations": 8143,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 74,
+    "visible_tracks_ending_mid_scene": 24,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "video_end": 42,
+    "left_view": 35,
+    "missed>5": 7,
+    "uncertainty_exhausted": 17
+   },
+   "observation_states": {
+    "tentative": 676,
+    "confirmed": 21128,
+    "stopped": 924
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 21743,
+    "curvature_aware": 481,
+    "multi_route": 125
+   },
+   "tracking_ms_per_frame": {
+    "mean": 105.38,
+    "median": 100.78,
+    "max": 259.64
+   },
+   "tracking_fps": 9.5
+  },
+  "exit_gates_only": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 399,
+   "tracks_unconfirmed": 131,
+   "tracks_confirmed": 268,
+   "confirmed_never_moved (parked/stationary, hidden)": 32,
+   "moved_but_non_target (hidden)": 131,
+   "visible_target_tracks": 104,
+   "visible_track_length_frames": {
+    "mean": 73.4,
+    "median": 64.5,
+    "max": 220
+   },
+   "visible_observations": 7633,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 81,
+    "visible_tracks_ending_mid_scene": 23,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "uncertainty_exhausted": 19,
+    "exit_gate": 9,
+    "left_view": 27,
+    "video_end": 42,
+    "missed>5": 7
+   },
+   "observation_states": {
+    "tentative": 695,
+    "confirmed": 21197,
+    "stopped": 864
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 22357
+   },
+   "tracking_ms_per_frame": {
+    "mean": 53.37,
+    "median": 53.25,
+    "max": 129.16
+   },
+   "tracking_fps": 18.7
+  },
+  "topology_off": {
+   "note": "diagnostic only (no ground truth)",
+   "tracks_created": 398,
+   "tracks_unconfirmed": 125,
+   "tracks_confirmed": 273,
+   "confirmed_never_moved (parked/stationary, hidden)": 32,
+   "moved_but_non_target (hidden)": 141,
+   "visible_target_tracks": 100,
+   "visible_track_length_frames": {
+    "mean": 73.9,
+    "median": 63.0,
+    "max": 218
+   },
+   "visible_observations": 7390,
+   "fragmentation_proxy": {
+    "visible_tracks_starting_mid_scene": 79,
+    "visible_tracks_ending_mid_scene": 20,
+    "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+   },
+   "end_reasons_visible": {
+    "missed>5": 8,
+    "left_view": 32,
+    "uncertainty_exhausted": 15,
+    "video_end": 45
+   },
+   "observation_states": {
+    "tentative": 697,
+    "confirmed": 21516,
+    "stopped": 817
+   },
+   "prediction_modes_used_on_matches": {
+    "image_kinematic": 22632
+   },
+   "tracking_ms_per_frame": {
+    "mean": 55.4,
+    "median": 55.07,
+    "max": 89.14
+   },
+   "tracking_fps": 18.1
+  }
+ }
+}

@@ -1,0 +1,165 @@
+{
+  "video": "TAAT_intersection_10fps",
+  "frames": 220,
+  "camera_motion_compensated": true,
+  "config": {
+    "track_classes": [
+      1,
+      3,
+      2,
+      5,
+      7
+    ],
+    "target_classes": [
+      1,
+      3
+    ],
+    "heavy_classes": [
+      5,
+      7
+    ],
+    "high_conf": 0.3,
+    "low_conf": 0.12,
+    "cross_class_iou": 0.7,
+    "fit_window": 8,
+    "max_accel_h": 0.05,
+    "sigma_base_h": 0.15,
+    "sigma_speed_growth": 0.35,
+    "sigma_miss_growth_h": 0.12,
+    "sigma_max_h": 3.0,
+    "accel_min_obs": 6,
+    "accel_resid_ratio": 0.6,
+    "route_ambiguity_deg": 30.0,
+    "route_weight": 0.5,
+    "route_max_hypotheses": 3,
+    "route_max_dnorm": 1.5,
+    "route_min_cos": 0.5,
+    "reliable_min": 0.6,
+    "gate_k": 3.0,
+    "max_cost": 0.65,
+    "max_cost_low": 0.45,
+    "weights": {
+      "pos": 0.3,
+      "iou": 0.2,
+      "scale": 0.1,
+      "dir": 0.1,
+      "app": 0.15,
+      "topo": 0.03,
+      "cls": 0.05
+    },
+    "tiny_side_px": 16,
+    "small_side_px": 32,
+    "confirm_hits": 3,
+    "confirm_window": 5,
+    "confirm_score_sum": 0.9,
+    "move_thresh_h": 0.6,
+    "move_thresh_sigma": 3.0,
+    "loc_sigma_h": 0.05,
+    "reg_sigma_px_moving_camera": 1.5,
+    "stop_speed_h": 0.02,
+    "stop_frames": 3,
+    "class_forget": 0.97,
+    "resolution_ref_px": 64,
+    "target_on": 0.55,
+    "target_off": 0.45,
+    "miss_unexplained": 5,
+    "miss_occluded": 15,
+    "miss_heavy": 30,
+    "occlusion_ioa": 0.3,
+    "queue_radius_h": 3.0,
+    "queue_min_stopped": 2,
+    "border_margin_px": 4,
+    "exit_min_speed_h": 0.05,
+    "appearance_alpha": 0.3,
+    "topo_motion": false,
+    "topo_cost": true,
+    "exit_gates": true
+  },
+  "detections": "outputs/phase3/TAAT_intersection_10fps/detections_adaptive.json (RT-DETR-R18 adaptive)",
+  "taat": {
+    "note": "diagnostic only (no ground truth)",
+    "tracks_created": 349,
+    "tracks_unconfirmed": 124,
+    "tracks_confirmed": 225,
+    "confirmed_never_moved (parked/stationary, hidden)": 30,
+    "moved_but_non_target (hidden)": 112,
+    "visible_target_tracks": 94,
+    "visible_track_length_frames": {
+      "mean": 90.6,
+      "median": 80.5,
+      "max": 215
+    },
+    "visible_observations": 8514,
+    "visible_observations_hidden_later_by_class": 1987,
+    "fragmentation_proxy": {
+      "visible_tracks_starting_mid_scene": 67,
+      "visible_tracks_ending_mid_scene": 14,
+      "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+    },
+    "end_reasons_visible": {
+      "video_end": 54,
+      "exit_gate": 13,
+      "missed>5": 9,
+      "left_view": 16,
+      "uncertainty_exhausted": 2
+    },
+    "observation_states": {
+      "tentative": 607,
+      "confirmed": 22625,
+      "stopped": 867
+    },
+    "prediction_modes_used_on_matches": {
+      "image_cv": 23323,
+      "image_accel": 427
+    },
+    "tracking_ms_per_frame": {
+      "mean": 74.47,
+      "median": 72.43,
+      "max": 174.05
+    },
+    "tracking_fps": 13.4,
+    "evidence_trajectories_queued": 68
+  },
+  "no_topology": {
+    "note": "diagnostic only (no ground truth)",
+    "tracks_created": 345,
+    "tracks_unconfirmed": 122,
+    "tracks_confirmed": 223,
+    "confirmed_never_moved (parked/stationary, hidden)": 28,
+    "moved_but_non_target (hidden)": 111,
+    "visible_target_tracks": 95,
+    "visible_track_length_frames": {
+      "mean": 90.7,
+      "median": 79.0,
+      "max": 215
+    },
+    "visible_observations": 8619,
+    "visible_observations_hidden_later_by_class": 2135,
+    "fragmentation_proxy": {
+      "visible_tracks_starting_mid_scene": 68,
+      "visible_tracks_ending_mid_scene": 13,
+      "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+    },
+    "end_reasons_visible": {
+      "video_end": 56,
+      "left_view": 29,
+      "missed>5": 8,
+      "uncertainty_exhausted": 2
+    },
+    "observation_states": {
+      "tentative": 599,
+      "confirmed": 22650,
+      "stopped": 880
+    },
+    "prediction_modes_used_on_matches": {
+      "image_cv": 23358,
+      "image_accel": 426
+    },
+    "tracking_ms_per_frame": {
+      "mean": 64.05,
+      "median": 63.43,
+      "max": 90.3
+    },
+    "tracking_fps": 15.6
+  }
+}

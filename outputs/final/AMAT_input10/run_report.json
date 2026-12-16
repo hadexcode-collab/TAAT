@@ -1,0 +1,84 @@
+{
+  "video": "data/AMAT_input10.mp4",
+  "frames": 300,
+  "resolution": [
+    1280,
+    720
+  ],
+  "video_fps": 10.0,
+  "hardware": {
+    "machine": "arm64",
+    "device_detector": "mps",
+    "device_segmentation": "mps",
+    "torch": "2.15.0",
+    "python": "3.12.7"
+  },
+  "camera_motion_compensated": false,
+  "static_tiles": 2,
+  "timings_s": {
+    "initialisation_s": 3.98,
+    "scene_analysis_s": 5.12,
+    "calibration_planning_s": 5.25,
+    "per_frame_pass_s": 57.94,
+    "annotation_s": 4.3
+  },
+  "per_frame_ms": {
+    "decode": 0.27,
+    "camera": 0.0,
+    "detect_full": 61.85,
+    "detect_tiles": 119.59,
+    "merge": 0.9,
+    "track": 10.53
+  },
+  "throughput_fps": {
+    "per_frame_pass (decode+camera+detection+merge+tracking)": 5.18,
+    "end_to_end_excl_initialisation (scene+calibration+per-frame+annotation)": 4.13,
+    "end_to_end_incl_initialisation": 3.92,
+    "tracking_only": 95.0
+  },
+  "tracking_diagnostics": {
+    "note": "diagnostic only (no ground truth)",
+    "tracks_created": 117,
+    "tracks_unconfirmed": 30,
+    "tracks_confirmed": 87,
+    "confirmed_never_moved (parked/stationary, hidden)": 3,
+    "moved_but_non_target (hidden)": 55,
+    "visible_target_tracks": 31,
+    "visible_track_length_frames": {
+      "mean": 36.8,
+      "median": 29.0,
+      "max": 117
+    },
+    "visible_observations": 1142,
+    "visible_observations_hidden_later_by_class": 579,
+    "fragmentation_proxy": {
+      "visible_tracks_starting_mid_scene": 30,
+      "visible_tracks_ending_mid_scene": 5,
+      "definition": "start after frame 3 / end before last 4 frames, >6% of min(W,H) from the border, and (end) not by exit/left_view"
+    },
+    "end_reasons_visible": {
+      "exit_gate": 7,
+      "left_view": 18,
+      "uncertainty_exhausted": 3,
+      "missed>5": 2,
+      "video_end": 1
+    },
+    "observation_states": {
+      "tentative": 213,
+      "confirmed": 3935,
+      "stopped": 37
+    },
+    "prediction_modes_used_on_matches": {
+      "image_cv": 3755,
+      "image_accel": 313
+    },
+    "tracking_ms_per_frame": {
+      "mean": 10.53,
+      "median": 10.57,
+      "max": 17.62
+    },
+    "tracking_fps": 95.0
+  },
+  "evidence_trajectories_queued": 25,
+  "config_frozen": "Phase 4.1 (taat/config.py)"
+}

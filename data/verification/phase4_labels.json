@@ -1,0 +1,29 @@
+{
+  "note": "Manual trajectory verification by visual inspection (Claude) of filmstrips in outputs/phase4/verification/, 2026-12-15, cross-checked against track positions in tracks.json where boxes were adjacent. Per thumbnail (every 4 frames, 10 per sample): visible track ID on the sample vehicle; 0 = vehicle in view but no visible box; -1 = vehicle out of view or not verifiable. 'switches' = times the sample received an ID that had been on a different vehicle (manual). The tracker was revised twice after inspecting earlier renders of these same samples (Frenet velocity bug, exit-gate verification), so the sample is not fully held out.",
+  "samples": {
+    "amat_60_0": {"taat": [30, 30, -1, -1, -1, -1, -1, -1, -1, -1], "no_topology": [11, 11, -1, -1, -1, -1, -1, -1, -1, -1],
+                  "switches": {"taat": 0, "no_topology": 0}, "comment": "scooter leaves view at left after f64"},
+    "amat_60_1": {"taat": [0, 0, 0, 0, 0, 0, 46, 46, 46, 46], "no_topology": [9, 9, 9, 9, 9, 9, 9, 9, 9, 9],
+                  "switches": {"taat": 1, "no_topology": 0}, "comment": "slow far-field rider in a 3-rider cluster; TAAT 46 moves from the right neighbour onto the sample at ~f84"},
+    "amat_140_2": {"taat": [48, 48, 48, 48, 48, 48, 48, 48, 48, 48], "no_topology": [50, 50, 50, 50, 50, 50, 50, 50, 50, 50],
+                   "switches": {"taat": 0, "no_topology": 0}},
+    "amat_140_3": {"taat": [46, 46, 46, 46, 46, 46, 46, 46, 46, -1], "no_topology": [9, 9, 9, 9, 9, 9, 9, 9, 9, -1],
+                   "switches": {"taat": 0, "no_topology": 0}, "comment": "same physical scooter as amat_60_1, later window"},
+    "amat_220_4": {"taat": [104, 104, -1, -1, -1, -1, -1, -1, -1, -1], "no_topology": [102, 102, -1, -1, -1, -1, -1, -1, -1, -1],
+                   "switches": {"taat": 0, "no_topology": 0}},
+    "amat_220_5": {"taat": [106, 106, 106, 106, 106, 106, 106, 106, 106, 106], "no_topology": [108, 108, 108, 108, 108, 108, 108, 108, 108, 108],
+                   "switches": {"taat": 0, "no_topology": 0}},
+    "taat_30_6": {"taat": [82, 82, 82, 82, 82, 82, 82, 82, 82, 82], "no_topology": [82, 82, 82, 82, 82, 82, 82, 82, 82, 82],
+                  "switches": {"taat": 0, "no_topology": 0}},
+    "taat_30_7": {"taat": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0], "no_topology": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                  "switches": {"taat": 0, "no_topology": 0}, "comment": "tracked internally in both runs (49 obs) but hidden: aggregated class car 0.40 / truck 0.21 / motorcycle 0.39"},
+    "taat_100_8": {"taat": [196, 196, 196, 196, 196, 196, 196, 196, 196, 0], "no_topology": [211, 211, 211, 211, 211, 211, 211, 211, 211, 211],
+                   "switches": {"taat": 0, "no_topology": 0}},
+    "taat_100_9": {"taat": [231, 231, 231, 231, 231, 231, 231, 231, 231, 284], "no_topology": [235, 235, 235, 235, 235, 235, 235, 235, 235, 235],
+                   "switches": {"taat": 0, "no_topology": 0}, "comment": "TAAT: new duplicate track 284 takes the sample at f136 while 231 drifts onto the neighbouring bike (identity error on the neighbour, not in this sample's count)"},
+    "taat_170_10": {"taat": [240, 240, 240, 240, 240, 240, 240, 240, 240, 240], "no_topology": [292, 292, 292, 292, 292, 292, 292, 292, 292, 292],
+                    "switches": {"taat": 0, "no_topology": 0}},
+    "taat_170_11": {"taat": [283, 283, 283, 291, 283, 291, 283, -1, -1, -1], "no_topology": [294, 294, 294, 294, 294, 0, 294, -1, -1, -1],
+                    "switches": {"taat": 0, "no_topology": 0}, "comment": "TAAT: two visible tracks (283, 291) on the same motorcycle alternate (duplicate). f198+ viewport jumps to a crowd: not verifiable"}
+  }
+}
