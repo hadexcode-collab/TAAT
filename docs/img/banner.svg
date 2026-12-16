@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="TAAT banner: stylised road, topology and tracked two-wheelers (illustration)">
+<title>TAAT banner: stylised road, topology and tracked two-wheelers (illustration)</title>
+<rect width="1200" height="320" rx="14" fill="#0B1A2E"/>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1A2E"/><stop offset="1" stop-color="#0F2A44"/></linearGradient><linearGradient id="road" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1B3554"/><stop offset="1" stop-color="#22466B"/></linearGradient></defs>
+<rect width="1200" height="320" rx="14" fill="url(#g)"/>
+<line x1="560" y1="0" x2="560" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="600" y1="0" x2="600" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="640" y1="0" x2="640" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="680" y1="0" x2="680" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="720" y1="0" x2="720" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="760" y1="0" x2="760" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="800" y1="0" x2="800" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="840" y1="0" x2="840" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="880" y1="0" x2="880" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="920" y1="0" x2="920" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="960" y1="0" x2="960" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="1000" y1="0" x2="1000" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="1040" y1="0" x2="1040" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="1080" y1="0" x2="1080" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="1120" y1="0" x2="1120" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="1160" y1="0" x2="1160" y2="320" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="20" x2="1200" y2="20" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="60" x2="1200" y2="60" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="100" x2="1200" y2="100" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="140" x2="1200" y2="140" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="180" x2="1200" y2="180" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="220" x2="1200" y2="220" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="260" x2="1200" y2="260" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<line x1="560" y1="300" x2="1200" y2="300" stroke="#24415F" stroke-width="0.5" opacity="0.35"/>
+<path d="M 600 320 C 760 240, 900 150, 1010 70 L 1046 70 C 980 160, 1000 250, 1130 320 Z" fill="url(#road)" stroke="#5C7391" stroke-width="1.2"/>
+<path d="M 865 320 C 905 230, 950 150, 1028 70" fill="none" stroke="#F4F7FB" stroke-width="2" stroke-dasharray="10 9" opacity="0.55"/>
+<path d="M 870 318 C 908 232, 952 152, 1028 72" fill="none" stroke="#2EC4B6" stroke-width="2.5" opacity="0.9"/>
+<path d="M 925 200 C 980 190, 1060 190, 1180 176" fill="none" stroke="#2EC4B6" stroke-width="2" stroke-dasharray="3 5" opacity="0.7"/>
+<circle cx="1028" cy="72" r="5" fill="#0B1A2E" stroke="#2EC4B6" stroke-width="2.5"/>
+<circle cx="925" cy="200" r="7" fill="#0B1A2E" stroke="#2EC4B6" stroke-width="2.5"/>
+<circle cx="870" cy="318" r="5" fill="#0B1A2E" stroke="#2EC4B6" stroke-width="2.5"/>
+<line x1="1006" y1="66" x2="1052" y2="78" stroke="#F4A541" stroke-width="3"/>
+<line x1="700" y1="316" x2="1040" y2="316" stroke="#F4A541" stroke-width="3"/>
+<polyline points="1000,100 970,112 946,128" fill="none" stroke="#F4A541" stroke-width="1.6" opacity="0.7"/>
+<rect x="930" y="128" width="16" height="20" rx="3" fill="none" stroke="#F4A541" stroke-width="2"/><rect x="930" y="111" width="24" height="16" rx="3" fill="#F4A541"/><text x="934" y="123.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#0B1A2E" text-anchor="start" >07</text>
+<polyline points="950,150 918,168 895,190" fill="none" stroke="#F4A541" stroke-width="1.6" opacity="0.7"/>
+<rect x="880" y="190" width="22" height="28" rx="3" fill="none" stroke="#F4A541" stroke-width="2"/><rect x="880" y="173" width="24" height="16" rx="3" fill="#F4A541"/><text x="884" y="185.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#0B1A2E" text-anchor="start" >12</text>
+<polyline points="1010,150 1002,180 998,210" fill="none" stroke="#F4A541" stroke-width="1.6" opacity="0.7"/>
+<rect x="985" y="210" width="26" height="32" rx="3" fill="none" stroke="#F4A541" stroke-width="2"/><rect x="985" y="193" width="24" height="16" rx="3" fill="#F4A541"/><text x="989" y="205.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#0B1A2E" text-anchor="start" >31</text>
+<polyline points="880,200 850,222 825,246" fill="none" stroke="#F4A541" stroke-width="1.6" opacity="0.7"/>
+<rect x="805" y="246" width="34" height="42" rx="3" fill="none" stroke="#F4A541" stroke-width="2"/><rect x="805" y="229" width="24" height="16" rx="3" fill="#F4A541"/><text x="809" y="241.5" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11" font-weight="700" fill="#0B1A2E" text-anchor="start" >46</text>
+<rect x="1088" y="240" width="54" height="34" rx="3" fill="none" stroke="#5C7391" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="1115" y="288" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#93A6BF" text-anchor="middle" >parked: hidden</text>
+<text x="60" y="118" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="76" font-weight="800" fill="#F4F7FB" text-anchor="start" letter-spacing="6">TAAT</text>
+<text x="62" y="156" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="600" fill="#2EC4B6" text-anchor="start" >Topology-Aware Adaptive Tracking</text>
+<text x="62" y="186" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="400" fill="#F4F7FB" text-anchor="start" >Small-vehicle detection and tracking for Indian road video</text>
+<text x="62" y="236" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93A6BF" text-anchor="start" >custom motion · custom association · custom lifecycle</text>
+<text x="62" y="258" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#93A6BF" text-anchor="start" >no Kalman filter · no SORT-family trackers · Apple Silicon</text>
+<rect x="1062.8" y="17" width="117.19999999999999" height="22" rx="11" fill="none" stroke="#F4A541" stroke-width="1.2"/><text x="1121.4" y="32.5" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="middle" letter-spacing="1">ILLUSTRATION</text>
+</svg>

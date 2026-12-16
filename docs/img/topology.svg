@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="440" viewBox="0 0 960 440" role="img" aria-label="Road topology: mask states, junctions, exit gates and their use (schematic)">
+<title>Road topology: mask states, junctions, exit gates and their use (schematic)</title>
+<rect width="960" height="440" rx="14" fill="#0B1A2E"/>
+<text x="30" y="42" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F4F7FB" text-anchor="start" >What TAAT learns about the road — and what it uses</text>
+<rect x="837.1" y="17" width="92.89999999999999" height="22" rx="11" fill="none" stroke="#F4A541" stroke-width="1.2"/><text x="883.55" y="32.5" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="middle" letter-spacing="1">SCHEMATIC</text>
+<rect x="30" y="64" width="520" height="300" rx="10" fill="#11243B" stroke="#24415F"/>
+<rect x="50" y="84" width="480" height="260" fill="#0E2036"/>
+<path d="M 50 234 L 530 204 L 530 274 L 50 304 Z" fill="#2EC4B6" fill-opacity="0.22"/>
+<path d="M 250 84 L 320 84 L 340 344 L 220 344 Z" fill="#2EC4B6" fill-opacity="0.22"/>
+<path d="M 430 210 L 530 202 L 530 272 L 430 284 Z" fill="#F4A541" fill-opacity="0.35"/>
+<rect x="170" y="262" width="30" height="16" fill="#F4F7FB" fill-opacity="0.35"/>
+<path d="M 50 269 L 290 250 L 530 238" fill="none" stroke="#F4F7FB" stroke-width="2"/>
+<path d="M 285 84 L 290 250 L 280 344" fill="none" stroke="#F4F7FB" stroke-width="2"/>
+<circle cx="290" cy="250" r="34" fill="none" stroke="#F4A541" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="332" y="316" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="start" >junction cluster</text>
+<line x1="52" y1="236" x2="52" y2="302" stroke="#2EC4B6" stroke-width="4"/>
+<text x="60" y="230" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#2EC4B6" text-anchor="start" >image exit</text>
+<line x1="252" y1="86" x2="318" y2="86" stroke="#2EC4B6" stroke-width="4"/>
+<text x="326" y="98" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#2EC4B6" text-anchor="start" >image exit</text>
+<line x1="430" y1="208" x2="430" y2="286" stroke="#F4A541" stroke-width="3" stroke-dasharray="4 3"/>
+<text x="380" y="194" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="start" >uncertain endpoint</text>
+<text x="162" y="294" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10" font-weight="400" fill="#F4F7FB" text-anchor="start" >inferred</text>
+<rect x="570" y="64" width="360" height="300" rx="10" fill="#11243B" stroke="#24415F"/>
+<text x="588" y="92" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#2EC4B6" text-anchor="start" >Road map (SegFormer-B0, 15 frames)</text>
+<rect x="588" y="108" width="16" height="14" rx="2" fill="#2EC4B6" fill-opacity="0.5" stroke="#5C7391"/><text x="612" y="120" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >road (confirmed by votes)</text>
+<rect x="588" y="132" width="16" height="14" rx="2" fill="#F4F7FB" fill-opacity="0.45" stroke="#5C7391"/><text x="612" y="144" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >inferred (enclosed by road)</text>
+<rect x="588" y="156" width="16" height="14" rx="2" fill="#F4A541" fill-opacity="0.6" stroke="#5C7391"/><text x="612" y="168" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >unknown: never counted as road</text>
+<rect x="588" y="180" width="16" height="14" rx="2" fill="#0E2036" fill-opacity="1" stroke="#5C7391"/><text x="612" y="192" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >non-road / removed curb strip</text>
+<text x="588" y="222" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#2EC4B6" text-anchor="start" >Used by the final tracker</text>
+<text x="588" y="246" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >✓ tile weights (soft road prior, nothing excluded)</text>
+<text x="588" y="266" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >✓ exit gates: verified outward crossings</text>
+<text x="588" y="286" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >✓ weak association cue (weight 0.03)</text>
+<text x="588" y="316" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F4A541" text-anchor="start" >Not used for motion any more</text>
+<text x="588" y="338" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >✗ Frenet centreline prediction (removed)</text>
+<text x="588" y="356" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >✗ route hypotheses (off by default)</text>
+<text x="30" y="392" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#F4F7FB" text-anchor="start" >Motion is predicted in image space everywhere: that is the fallback that won (see motion_comparison.svg).</text>
+<text x="30" y="414" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#93A6BF" text-anchor="start" >Topology improved where detection effort goes; it did not improve tracking accuracy in the ablation.</text>
+</svg>

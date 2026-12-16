@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-label="Measured prediction error: road-based versus image-space prediction">
+<title>Measured prediction error: road-based versus image-space prediction</title>
+<rect width="960" height="430" rx="14" fill="#0B1A2E"/>
+<text x="30" y="42" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F4F7FB" text-anchor="start" >Road-based prediction lost to plain image-space extrapolation</text>
+<rect x="845.2" y="17" width="84.8" height="22" rx="11" fill="none" stroke="#F4A541" stroke-width="1.2"/><text x="887.6" y="32.5" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="middle" letter-spacing="1">MEASURED</text>
+<text x="30" y="66" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#93A6BF" text-anchor="start" >Median prediction error in box heights (lower is better), Phase 4 diagnostic on TAAT’s own tracks</text>
+<rect x="30" y="90" width="435" height="270" rx="10" fill="#11243B" stroke="#24415F"/>
+<text x="48" y="118" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F7FB" text-anchor="start" >1 frame ahead</text>
+<line x1="205.0" y1="134" x2="205.0" y2="330" stroke="#24415F" stroke-dasharray="2 4"/>
+<text x="205.0" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="middle" >0.0</text>
+<line x1="283.57142857142856" y1="134" x2="283.57142857142856" y2="330" stroke="#24415F" stroke-dasharray="2 4"/>
+<text x="283.57142857142856" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="middle" >0.5</text>
+<line x1="362.1428571428571" y1="134" x2="362.1428571428571" y2="330" stroke="#24415F" stroke-dasharray="2 4"/>
+<text x="362.1428571428571" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="middle" >1.0</text>
+<text x="48" y="168" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#F4F7FB" text-anchor="start" >Curved road · Frenet</text>
+<rect x="205" y="150" width="20.3" height="15" rx="3" fill="#F4A541"/>
+<text x="231.27142857142857" y="162" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F4A541" text-anchor="start" >0.13</text>
+<rect x="205" y="170" width="9.7" height="15" rx="3" fill="#2EC4B6"/>
+<text x="220.74285714285713" y="182" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#2EC4B6" text-anchor="start" >0.06</text>
+<text x="48" y="230" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#F4F7FB" text-anchor="start" >Intersection · Frenet</text>
+<rect x="205" y="212" width="25.1" height="15" rx="3" fill="#F4A541"/>
+<text x="236.14285714285714" y="224" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F4A541" text-anchor="start" >0.16</text>
+<rect x="205" y="232" width="21.8" height="15" rx="3" fill="#2EC4B6"/>
+<text x="232.84285714285716" y="244" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#2EC4B6" text-anchor="start" >0.14</text>
+<text x="48" y="292" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#F4F7FB" text-anchor="start" >Intersection · route hyp.</text>
+<rect x="205" y="274" width="74.8" height="15" rx="3" fill="#F4A541"/>
+<text x="285.8" y="286" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F4A541" text-anchor="start" >0.48</text>
+<rect x="205" y="294" width="23.7" height="15" rx="3" fill="#2EC4B6"/>
+<text x="234.72857142857143" y="306" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#2EC4B6" text-anchor="start" >0.15</text>
+<rect x="495" y="90" width="435" height="270" rx="10" fill="#11243B" stroke="#24415F"/>
+<text x="513" y="118" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="#F4F7FB" text-anchor="start" >5 frames ahead (≈ a 4-frame occlusion)</text>
+<line x1="670.0" y1="134" x2="670.0" y2="330" stroke="#24415F" stroke-dasharray="2 4"/>
+<text x="670.0" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="middle" >0.0</text>
+<line x1="748.5714285714286" y1="134" x2="748.5714285714286" y2="330" stroke="#24415F" stroke-dasharray="2 4"/>
+<text x="748.5714285714286" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="middle" >0.5</text>
+<line x1="827.1428571428571" y1="134" x2="827.1428571428571" y2="330" stroke="#24415F" stroke-dasharray="2 4"/>
+<text x="827.1428571428571" y="348" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="middle" >1.0</text>
+<text x="513" y="168" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#F4F7FB" text-anchor="start" >Curved road · Frenet</text>
+<rect x="670" y="150" width="76.1" height="15" rx="3" fill="#F4A541"/>
+<text x="752.0571428571428" y="162" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F4A541" text-anchor="start" >0.48</text>
+<rect x="670" y="170" width="53.1" height="15" rx="3" fill="#2EC4B6"/>
+<text x="729.1142857142858" y="182" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#2EC4B6" text-anchor="start" >0.34</text>
+<text x="513" y="230" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#F4F7FB" text-anchor="start" >Intersection · Frenet</text>
+<rect x="670" y="212" width="73.7" height="15" rx="3" fill="#F4A541"/>
+<text x="749.7" y="224" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F4A541" text-anchor="start" >0.47</text>
+<rect x="670" y="232" width="63.0" height="15" rx="3" fill="#2EC4B6"/>
+<text x="739.0142857142857" y="244" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#2EC4B6" text-anchor="start" >0.40</text>
+<text x="513" y="292" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12.5" font-weight="400" fill="#F4F7FB" text-anchor="start" >Intersection · route hyp.</text>
+<rect x="670" y="274" width="206.6" height="15" rx="3" fill="#F4A541"/>
+<text x="882.6428571428571" y="286" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#F4A541" text-anchor="start" >1.31</text>
+<rect x="670" y="294" width="82.0" height="15" rx="3" fill="#2EC4B6"/>
+<text x="758.0285714285715" y="306" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="11.5" font-weight="700" fill="#2EC4B6" text-anchor="start" >0.52</text>
+<rect x="30" y="378" width="14" height="10" rx="2" fill="#F4A541"/><text x="50" y="387" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >road-based (Frenet along centreline / route hypotheses)</text>
+<rect x="440" y="378" width="14" height="10" rx="2" fill="#2EC4B6"/><text x="460" y="387" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >image-space least squares (what the final tracker uses)</text>
+<text x="30" y="414" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="start" >Detections stand in for truth (a diagnostic, not ground truth). Source: outputs/phase4/prediction_diagnostic.json</text>
+</svg>

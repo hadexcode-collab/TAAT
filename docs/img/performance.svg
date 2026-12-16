@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400" role="img" aria-label="Measured per-frame processing time and detection bottleneck">
+<title>Measured per-frame processing time and detection bottleneck</title>
+<rect width="960" height="400" rx="14" fill="#0B1A2E"/>
+<text x="30" y="42" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F4F7FB" text-anchor="start" >Where the time goes (per frame, end-to-end entry point)</text>
+<rect x="845.2" y="17" width="84.8" height="22" rx="11" fill="none" stroke="#F4A541" stroke-width="1.2"/><text x="887.6" y="32.5" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="middle" letter-spacing="1">MEASURED</text>
+<text x="30" y="66" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#93A6BF" text-anchor="start" >1280×720 at 10 FPS · Apple M3, 16 GB unified memory · PyTorch MPS</text>
+<text x="30" y="122" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F4F7FB" text-anchor="start" >Curved road</text>
+<text x="30" y="140" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#93A6BF" text-anchor="start" >300 frames</text>
+<rect x="170.0" y="104" width="64.7" height="34" fill="#2EC4B6"/>
+<rect x="234.7" y="104" width="125.1" height="34" fill="#F4A541"/>
+<rect x="359.8" y="104" width="11.0" height="34" fill="#F4F7FB"/>
+<rect x="370.8" y="104" width="1.2" height="34" fill="#5C7391"/>
+<text x="382.0541538461539" y="119" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#F4F7FB" text-anchor="start" >193 ms</text>
+<text x="382.0541538461539" y="136" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="400" fill="#93A6BF" text-anchor="start" >5.18 FPS</text>
+<text x="170" y="158" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#93A6BF" text-anchor="start" >tiles = 62% of the frame · end-to-end 4.13 FPS (incl. scene analysis + annotation) · init 4.0 s separate</text>
+<text x="30" y="218" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F4F7FB" text-anchor="start" >Intersection</text>
+<text x="30" y="236" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#93A6BF" text-anchor="start" >220 frames</text>
+<rect x="170.0" y="200" width="68.4" height="34" fill="#2EC4B6"/>
+<rect x="238.4" y="200" width="472.0" height="34" fill="#F4A541"/>
+<rect x="710.3" y="200" width="29.2" height="34" fill="#7FB7E6"/>
+<rect x="739.5" y="200" width="89.4" height="34" fill="#F4F7FB"/>
+<rect x="828.9" y="200" width="7.2" height="34" fill="#5C7391"/>
+<text x="846.128" y="215" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#F4F7FB" text-anchor="start" >637 ms</text>
+<text x="846.128" y="232" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="12" font-weight="400" fill="#93A6BF" text-anchor="start" >1.57 FPS</text>
+<text x="170" y="254" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#93A6BF" text-anchor="start" >tiles = 71% of the frame · end-to-end 1.41 FPS (incl. scene analysis + annotation) · init 3.2 s separate</text>
+<rect x="30" y="312" width="14" height="12" rx="2" fill="#2EC4B6"/><text x="50" y="322" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >full-frame detection</text>
+<rect x="204.0" y="312" width="14" height="12" rx="2" fill="#F4A541"/><text x="224.0" y="322" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >tile detection</text>
+<rect x="334.8" y="312" width="14" height="12" rx="2" fill="#7FB7E6"/><text x="354.8" y="322" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >camera compensation</text>
+<rect x="501.6" y="312" width="14" height="12" rx="2" fill="#F4F7FB"/><text x="521.6" y="322" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >tracking</text>
+<rect x="589.2" y="312" width="14" height="12" rx="2" fill="#5C7391"/><text x="609.2" y="322" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#F4F7FB" text-anchor="start" >decode + merge</text>
+<text x="30" y="356" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#F4F7FB" text-anchor="start" >The bottleneck is RT-DETR on zoomed tiles; tracking itself runs at 95 / 11.7 FPS on its own.</text>
+<text x="30" y="380" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="start" >Source: outputs/final/*/run_report.json (per-frame means).</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-label="Full-frame versus selective tiled detection (schematic with measured values)">
+<title>Full-frame versus selective tiled detection (schematic with measured values)</title>
+<rect width="960" height="470" rx="14" fill="#0B1A2E"/>
+<text x="30" y="42" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="700" fill="#F4F7FB" text-anchor="start" >Adaptive detection: spend pixels where small vehicles are</text>
+<rect x="748.0" y="17" width="182.0" height="22" rx="11" fill="none" stroke="#F4A541" stroke-width="1.2"/><text x="839.0" y="32.5" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="600" fill="#F4A541" text-anchor="middle" letter-spacing="1">SCHEMATIC + MEASURED</text>
+<rect x="30" y="64" width="435" height="268" rx="10" fill="#11243B" stroke="#24415F"/>
+<text x="48" y="92" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#F4F7FB" text-anchor="start" >Full frame only</text>
+<text x="48" y="112" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#93A6BF" text-anchor="start" >1280×720 squeezed to a 640 px input: a 20 px scooter becomes ~10 px</text>
+<rect x="60" y="130" width="375" height="190" fill="#0E2036" stroke="#5C7391"/>
+<path d="M 60 250 L 435 215 L 435 280 L 60 320 Z" fill="#1B3554"/>
+<path d="M 210 130 L 275 130 L 315 320 L 160 320 Z" fill="#1B3554"/>
+<rect x="120" y="265" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="155" y="280" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="200" y="258" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="245" y="248" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="290" y="265" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="322" y="242" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="360" y="255" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="390" y="230" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="265" y="190" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="250" y="160" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="300" y="295" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="180" y="300" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="60" y="130" width="375" height="190" fill="none" stroke="#F4F7FB" stroke-width="2"/>
+<rect x="116" y="261" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="151" y="276" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="196" y="254" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="495" y="64" width="435" height="268" rx="10" fill="#11243B" stroke="#24415F"/>
+<text x="513" y="92" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#2EC4B6" text-anchor="start" >TAAT: full frame + selective tiles</text>
+<text x="513" y="112" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="400" fill="#93A6BF" text-anchor="start" >tiles where  road prior × zoom need + observed small-box density  is high</text>
+<rect x="525" y="130" width="375" height="190" fill="#0E2036" stroke="#5C7391"/>
+<path d="M 525 250 L 900 215 L 900 280 L 525 320 Z" fill="#1B3554"/>
+<path d="M 675 130 L 740 130 L 780 320 L 625 320 Z" fill="#1B3554"/>
+<rect x="585" y="265" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="620" y="280" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="665" y="258" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="710" y="248" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="755" y="265" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="787" y="242" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="825" y="255" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="855" y="230" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="730" y="190" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="715" y="160" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="765" y="295" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="645" y="300" width="6" height="8" rx="1" fill="#F4F7FB" opacity="0.8"/>
+<rect x="525" y="130" width="375" height="190" fill="none" stroke="#F4F7FB" stroke-width="2"/>
+<rect x="565" y="200" width="110" height="110" fill="#F4A541" fill-opacity="0.08" stroke="#F4A541" stroke-width="2"/>
+<rect x="675" y="185" width="110" height="110" fill="#F4A541" fill-opacity="0.08" stroke="#F4A541" stroke-width="2"/>
+<rect x="780" y="180" width="110" height="110" fill="#F4A541" fill-opacity="0.08" stroke="#F4A541" stroke-width="2"/>
+<rect x="675" y="130" width="95" height="95" fill="#F4A541" fill-opacity="0.08" stroke="#F4A541" stroke-width="2"/>
+<rect x="581" y="261" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="616" y="276" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="661" y="254" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="706" y="244" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="751" y="261" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="783" y="238" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="821" y="251" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="851" y="226" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="726" y="186" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="711" y="156" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="761" y="291" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<rect x="641" y="296" width="14" height="16" fill="none" stroke="#2EC4B6" stroke-width="1.6"/>
+<text x="30" y="360" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#93A6BF" text-anchor="start" >scene</text>
+<text x="260" y="360" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#93A6BF" text-anchor="start" >sample recall, full frame</text>
+<text x="470" y="360" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#93A6BF" text-anchor="start" >with tiles</text>
+<text x="610" y="360" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#93A6BF" text-anchor="start" >tiles / frame</text>
+<text x="760" y="360" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="600" fill="#93A6BF" text-anchor="start" >cost per frame</text>
+<text x="30" y="386" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >Intersection (aerial)</text>
+<text x="260" y="386" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >3/43</text>
+<text x="470" y="386" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#F4A541" text-anchor="start" >30/43</text>
+<text x="610" y="386" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >8.2</text>
+<text x="760" y="386" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >70 → 645 ms</text>
+<text x="30" y="410" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >Curved road (perspective)</text>
+<text x="260" y="410" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >11/12</text>
+<text x="470" y="410" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="700" fill="#F4A541" text-anchor="start" >11/12</text>
+<text x="610" y="410" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >2.0</text>
+<text x="760" y="410" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#F4F7FB" text-anchor="start" >62 → 184 ms</text>
+<text x="30" y="444" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="start" >Measured with RT-DETR-R18 on an Apple M3 (MPS); recall on AI-verified samples of 12 + 43 two-wheelers.</text>
+<text x="30" y="460" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="10.5" font-weight="400" fill="#5C7391" text-anchor="start" >Sources: outputs/phase3/verification/verification_scores.json · outputs/phase3/*/phase3_report.json</text>
+</svg>
